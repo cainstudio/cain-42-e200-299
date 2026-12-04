@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.e231.experiments.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "experiments": [
+  {
+   "id": "E231-OPENWORLD-01",
+   "question": "Does the E202/E205 dev-only macro-learning METHOD, learned on string families, transfer to the structurally different E186 integer-tuple domain better than scratch, and does context-aware method reuse beat raw random memory?",
+   "preregistration_sha256": "0410ee84527fa2f7239da3a18abdf8bfe70448d61bcc217dea3f0eae565bf585",
+   "frozen_at": "2026-11-24T19:24:05Z",
+   "started_at": "2026-11-24T19:30:51Z",
+   "status": "COMPLETED",
+   "arms": [
+    "context (method, no raw)",
+    "raw (method + 16 random macros)",
+    "scratch (primitive depth-4 24k)",
+    "compute (primitive depth-4 48k)"
+   ],
+   "generations": 4,
+   "budget": {
+    "search_candidates": 24000,
+    "compute_control_candidates": 48000,
+    "max_depth": 4
+   },
+   "sealed_tasks": 90,
+   "dev_tasks": 90,
+   "model_calls": 0,
+   "api_spend_usd": 0.0
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e269.verify.v1\", \"checks\": 34, \"passed\": 34, \"failed\": [], \"counts\": {\"primary_primary\": {\"complete_active\": 48, \"complete_passive\": 47, \"z3_20\": 47, \"z3_300\": 0, \"exact_cover\": 45, \"accuracy_greedy\": 40, \"table\": 0, \"random\": 0}, \"primary_secondary\": {\"complete_active\": 48, \"complete_passive\": 39, \"z3_20\": 44, \"z3_300\": 42, \"exact_cover\": 42, \"accuracy_greedy\": 34, \"table\": 0, \"random\": 0}, \"replication_primary\": {\"complete_active\": 24, \"complete_passive\": 24, \"z3_20\": 24, \"z3_300\": 0, \"exact_cover\": 24, \"accuracy_greedy\": 21, \"table\": 0, \"random\": 0}}, \"verdict\": \"NOT_SUPPORTED\", \"external_review\": \"NOT_OBTAINED\"}",
+ "passed": true
+}

@@ -1,0 +1,40 @@
+{
+ "suite": "e246y_tamper",
+ "cases": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "results": [
+  {
+   "mutation": "verdict flip",
+   "rejected": true
+  },
+  {
+   "mutation": "sealed value",
+   "rejected": true
+  },
+  {
+   "mutation": "selector swap",
+   "rejected": true
+  },
+  {
+   "mutation": "chain payload",
+   "rejected": true
+  },
+  {
+   "mutation": "salt substitution",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest hash",
+   "rejected": true
+  },
+  {
+   "mutation": "hypothesis flip",
+   "rejected": true
+  },
+  {
+   "mutation": "missing regime",
+   "rejected": true
+  }
+ ]
+}

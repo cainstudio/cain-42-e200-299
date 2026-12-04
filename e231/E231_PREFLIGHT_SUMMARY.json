@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.e231.preflight_summary.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "next_evolution": "E231",
+ "reason": "E203/E205 exist; E220 prereg; E230 claimed; E231 free",
+ "experiment": "open-world transfer: E205 string method -> E186 integer target; method vs scratch vs raw-random-memory vs context vs compute-matched",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

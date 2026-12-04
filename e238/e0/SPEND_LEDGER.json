@@ -1,0 +1,5154 @@
+{
+ "cap_usd": 3.3,
+ "spent_usd": 1.362311,
+ "calls": [
+  {
+   "family": "A",
+   "sample": 0,
+   "request_id": "req_011ChNkah65QGdRNvKPdMzV3",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1199
+   },
+   "cost_usd": 0.000783
+  },
+  {
+   "family": "B",
+   "sample": 0,
+   "request_id": "req_011ChNkb7aUeTq4jQjFSzD6K",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1644
+   },
+   "cost_usd": 0.00101
+  },
+  {
+   "family": "C",
+   "sample": 0,
+   "request_id": "req_011ChNkbgkmkQoeTr9ZJa5iJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1060
+   },
+   "cost_usd": 0.000705
+  },
+  {
+   "family": "D",
+   "sample": 0,
+   "request_id": "req_011ChNkc6ZzfwUyQmmM618NQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1181
+   },
+   "cost_usd": 0.000764
+  },
+  {
+   "family": "E",
+   "sample": 0,
+   "request_id": "req_011ChNkcYB75zqMEzN8XGAY7",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 327
+   },
+   "cost_usd": 0.000376
+  },
+  {
+   "family": "F",
+   "sample": 0,
+   "request_id": "req_011ChNkchTDohadj5mM1zUnz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 477
+   },
+   "cost_usd": 0.000408
+  },
+  {
+   "family": "G",
+   "sample": 0,
+   "request_id": "req_011ChNkcuqqx716Xyk2D9Pd1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1494
+   },
+   "cost_usd": 0.00092
+  },
+  {
+   "family": "H",
+   "sample": 0,
+   "request_id": "req_011ChNkdRQbcuuPPhN6MHDRB",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1905
+   },
+   "cost_usd": 0.001134
+  },
+  {
+   "family": "I",
+   "sample": 0,
+   "request_id": "req_011ChNke5nAdhs4DjaJwLc1T",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 234
+   },
+   "cost_usd": 0.00029
+  },
+  {
+   "family": "A",
+   "sample": 1,
+   "request_id": "req_011ChNkeCTkG3dHHpvDH629R",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1203
+   },
+   "cost_usd": 0.000785
+  },
+  {
+   "family": "B",
+   "sample": 1,
+   "request_id": "req_011ChNkedQgtbkUtqDzvMwR8",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1800
+   },
+   "cost_usd": 0.001088
+  },
+  {
+   "family": "C",
+   "sample": 1,
+   "request_id": "req_011ChNkfFTcP72K7DZKK3fq6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1487
+   },
+   "cost_usd": 0.000918
+  },
+  {
+   "family": "D",
+   "sample": 1,
+   "request_id": "req_011ChNkfnRSnjLPfnw42mMgJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1876
+   },
+   "cost_usd": 0.001112
+  },
+  {
+   "family": "E",
+   "sample": 1,
+   "request_id": "req_011ChNkgUN2gfaKE4BTGPNoD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 924
+   },
+   "cost_usd": 0.000674
+  },
+  {
+   "family": "F",
+   "sample": 1,
+   "request_id": "req_011ChNkgpwXkqsQBpBP9GfMU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1284
+   },
+   "cost_usd": 0.000812
+  },
+  {
+   "family": "G",
+   "sample": 1,
+   "request_id": "req_011ChNkhHAbsoAaKVH8HBLdS",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1102
+   },
+   "cost_usd": 0.000724
+  },
+  {
+   "family": "H",
+   "sample": 1,
+   "request_id": "req_011ChNkhgP7oa5CvzrN9Xo5A",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1406
+   },
+   "cost_usd": 0.000884
+  },
+  {
+   "family": "I",
+   "sample": 1,
+   "request_id": "req_011ChNkiBAjQT7yUTPTrrYgz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 929
+   },
+   "cost_usd": 0.000637
+  },
+  {
+   "family": "A",
+   "sample": 2,
+   "request_id": "req_011ChNkiWoBBDKKXZe1gzuAL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1076
+   },
+   "cost_usd": 0.000721
+  },
+  {
+   "family": "B",
+   "sample": 2,
+   "request_id": "req_011ChNkiuzwU9EbHAr2TBf2H",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1688
+   },
+   "cost_usd": 0.001032
+  },
+  {
+   "family": "C",
+   "sample": 2,
+   "request_id": "req_011ChNkjXnV1ZYaeU9pkfj51",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1359
+   },
+   "cost_usd": 0.000854
+  },
+  {
+   "family": "D",
+   "sample": 2,
+   "request_id": "req_011ChNkk5tnAvEnreqRFV9Li",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1678
+   },
+   "cost_usd": 0.001013
+  },
+  {
+   "family": "E",
+   "sample": 2,
+   "request_id": "req_011ChNkkisGqYLdgL6Zm8tPk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1030
+   },
+   "cost_usd": 0.000727
+  },
+  {
+   "family": "F",
+   "sample": 2,
+   "request_id": "req_011ChNkm7J91bg7qCRJALdu9",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1000
+   },
+   "cost_usd": 0.00067
+  },
+  {
+   "family": "G",
+   "sample": 2,
+   "request_id": "req_011ChNkmUgGvTEJXGYUFPyKN",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1046
+   },
+   "cost_usd": 0.000696
+  },
+  {
+   "family": "H",
+   "sample": 2,
+   "request_id": "req_011ChNkmv7UPPBG5NyLcap4g",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1897
+   },
+   "cost_usd": 0.00113
+  },
+  {
+   "family": "I",
+   "sample": 2,
+   "request_id": "req_011ChNknd2qVebQdqYiq5gH5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 888
+   },
+   "cost_usd": 0.000617
+  },
+  {
+   "family": "A",
+   "sample": 3,
+   "request_id": "req_011ChNknwZpN3exExLy99hwT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 3,
+   "request_id": "req_011ChNkodNTbzA26PLBFXE6v",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1544
+   },
+   "cost_usd": 0.00096
+  },
+  {
+   "family": "C",
+   "sample": 3,
+   "request_id": "req_011ChNkpAjc5xGFP9upB3AiT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1339
+   },
+   "cost_usd": 0.000844
+  },
+  {
+   "family": "D",
+   "sample": 3,
+   "request_id": "req_011ChNkpg8BiLY92o8Dut4ws",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1279
+   },
+   "cost_usd": 0.000813
+  },
+  {
+   "family": "E",
+   "sample": 3,
+   "request_id": "req_011ChNkqBSJYdwmy2bkzudRf",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1064
+   },
+   "cost_usd": 0.000744
+  },
+  {
+   "family": "F",
+   "sample": 3,
+   "request_id": "req_011ChNkqbgpB8FD5VtBYr1zt",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1166
+   },
+   "cost_usd": 0.000753
+  },
+  {
+   "family": "G",
+   "sample": 3,
+   "request_id": "req_011ChNkr2b1eeiyMK8meCHEz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1691
+   },
+   "cost_usd": 0.001019
+  },
+  {
+   "family": "H",
+   "sample": 3,
+   "request_id": "req_011ChNkrdzEwbqXWwXQnF2HC",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 744
+   },
+   "cost_usd": 0.000553
+  },
+  {
+   "family": "I",
+   "sample": 3,
+   "request_id": "req_011ChNkrwTxuQCWdirgcDiLX",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 847
+   },
+   "cost_usd": 0.000596
+  },
+  {
+   "family": "A",
+   "sample": 4,
+   "request_id": "req_011ChNksFzhTVa5NxenmRUMm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1106
+   },
+   "cost_usd": 0.000736
+  },
+  {
+   "family": "B",
+   "sample": 4,
+   "request_id": "req_011ChNksfreHLjcpSx8gx7rT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1494
+   },
+   "cost_usd": 0.000935
+  },
+  {
+   "family": "C",
+   "sample": 4,
+   "request_id": "req_011ChNktC46JW3zdkBTLQGUP",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1895
+   },
+   "cost_usd": 0.001122
+  },
+  {
+   "family": "D",
+   "sample": 4,
+   "request_id": "req_011ChNktsfa56PTnpBXxQFZ6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1185
+   },
+   "cost_usd": 0.000767
+  },
+  {
+   "family": "E",
+   "sample": 4,
+   "request_id": "req_011ChNkuMTAbTMgkKZWDjrp6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1840
+   },
+   "cost_usd": 0.001132
+  },
+  {
+   "family": "F",
+   "sample": 4,
+   "request_id": "req_011ChNkv1h3nfsuPUzXV8rEt",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1528
+   },
+   "cost_usd": 0.000934
+  },
+  {
+   "family": "G",
+   "sample": 4,
+   "request_id": "req_011ChNkvYHZVmcpmU8jiymzp",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1072
+   },
+   "cost_usd": 0.000709
+  },
+  {
+   "family": "H",
+   "sample": 4,
+   "request_id": "req_011ChNkvw2Xokkc7YSixbjx5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1257
+   },
+   "cost_usd": 0.00081
+  },
+  {
+   "family": "I",
+   "sample": 4,
+   "request_id": "req_011ChNkwQ4zBXheQUxhLzb6o",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 687
+   },
+   "cost_usd": 0.000516
+  },
+  {
+   "family": "A",
+   "sample": 5,
+   "request_id": "req_011ChNkwgQjnquqBpJRQ6uDJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1996
+   },
+   "cost_usd": 0.001181
+  },
+  {
+   "family": "B",
+   "sample": 5,
+   "request_id": "req_011ChNkxQPbuEQVrafY9jmpu",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1390
+   },
+   "cost_usd": 0.000883
+  },
+  {
+   "family": "C",
+   "sample": 5,
+   "request_id": "req_011ChNkxwWNDMJ3tr2615Ae8",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1011
+   },
+   "cost_usd": 0.00068
+  },
+  {
+   "family": "D",
+   "sample": 5,
+   "request_id": "req_011ChNkyM4xr4ghSVs6XLbPA",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1289
+   },
+   "cost_usd": 0.000819
+  },
+  {
+   "family": "E",
+   "sample": 5,
+   "request_id": "req_011ChNkyq2ToTb6U6z8xp1rQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1740
+   },
+   "cost_usd": 0.001082
+  },
+  {
+   "family": "F",
+   "sample": 5,
+   "request_id": "req_011ChNkzUWTjVyjZcvZDXh4E",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 740
+   },
+   "cost_usd": 0.00054
+  },
+  {
+   "family": "G",
+   "sample": 5,
+   "request_id": "req_011ChNkzmNiYEjEAaw7RBSoU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1813
+   },
+   "cost_usd": 0.00108
+  },
+  {
+   "family": "H",
+   "sample": 5,
+   "request_id": "req_011ChNm1QWe1SafngBqevXuZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 974
+   },
+   "cost_usd": 0.000668
+  },
+  {
+   "family": "I",
+   "sample": 5,
+   "request_id": "req_011ChNm1mdt3fnhJn8Y2EnQq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 1402
+   },
+   "cost_usd": 0.000874
+  },
+  {
+   "family": "A",
+   "sample": 6,
+   "request_id": "req_011ChNm2FGHTkxxZLp3F3GW6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1902
+   },
+   "cost_usd": 0.001134
+  },
+  {
+   "family": "B",
+   "sample": 6,
+   "request_id": "req_011ChNm2uerb6HnxsxgFCsq5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1300
+   },
+   "cost_usd": 0.000838
+  },
+  {
+   "family": "C",
+   "sample": 6,
+   "request_id": "req_011ChNm3P3dCg7JgwBxYCyke",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "D",
+   "sample": 6,
+   "request_id": "req_011ChNm47T3MYwNTqdLjBgmV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "E",
+   "sample": 6,
+   "request_id": "req_011ChNm4rdMSZDaXJUPBtWPq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 930
+   },
+   "cost_usd": 0.000677
+  },
+  {
+   "family": "F",
+   "sample": 6,
+   "request_id": "req_011ChNm5BeaeQoK4zj1hMd6C",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 879
+   },
+   "cost_usd": 0.000609
+  },
+  {
+   "family": "G",
+   "sample": 6,
+   "request_id": "req_011ChNm5WQT1M5cxRpWrdnkn",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1604
+   },
+   "cost_usd": 0.000975
+  },
+  {
+   "family": "H",
+   "sample": 6,
+   "request_id": "req_011ChNm65meqfrWGvmzM6KVY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 544
+   },
+   "cost_usd": 0.000453
+  },
+  {
+   "family": "I",
+   "sample": 6,
+   "request_id": "req_011ChNm6L7N2E6VEZCwJi6bZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 1659
+   },
+   "cost_usd": 0.001002
+  },
+  {
+   "family": "A",
+   "sample": 7,
+   "request_id": "req_011ChNm6vd1dreywBgpJYb2p",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 7,
+   "request_id": "req_011ChNm7dyBXd1kXyXQGUTX1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1005
+   },
+   "cost_usd": 0.000691
+  },
+  {
+   "family": "C",
+   "sample": 7,
+   "request_id": "req_011ChNm82De3UXYrnnNPyPs6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "D",
+   "sample": 7,
+   "request_id": "req_011ChNm8nKFZ8Yx8njkESqTP",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "E",
+   "sample": 7,
+   "request_id": "req_011ChNm9aKx6rygKMA9ZX98q",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 624
+   },
+   "cost_usd": 0.000524
+  },
+  {
+   "family": "F",
+   "sample": 7,
+   "request_id": "req_011ChNm9qQozcmrjkqMgcfsQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1327
+   },
+   "cost_usd": 0.000833
+  },
+  {
+   "family": "G",
+   "sample": 7,
+   "request_id": "req_011ChNmAK2Egx1JPHY9bDcoD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1885
+   },
+   "cost_usd": 0.001116
+  },
+  {
+   "family": "H",
+   "sample": 7,
+   "request_id": "req_011ChNmB1QMuwhVnQ4B5e5E7",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1151
+   },
+   "cost_usd": 0.000757
+  },
+  {
+   "family": "I",
+   "sample": 7,
+   "request_id": "req_011ChNmBT1jHzgGYiXvKgJp4",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 279
+   },
+   "cost_usd": 0.000312
+  },
+  {
+   "family": "A",
+   "sample": 8,
+   "request_id": "req_011ChNmBaqXJsduLVh2uK8An",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1154
+   },
+   "cost_usd": 0.00076
+  },
+  {
+   "family": "B",
+   "sample": 8,
+   "request_id": "req_011ChNmBz6VzSmw3JF731YRm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1913
+   },
+   "cost_usd": 0.001145
+  },
+  {
+   "family": "C",
+   "sample": 8,
+   "request_id": "req_011ChNmChhJ57ukGBMLNdYbr",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1904
+   },
+   "cost_usd": 0.001126
+  },
+  {
+   "family": "D",
+   "sample": 8,
+   "request_id": "req_011ChNmDR7BiM2j3rBfJVJfo",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1747
+   },
+   "cost_usd": 0.001048
+  },
+  {
+   "family": "E",
+   "sample": 8,
+   "request_id": "req_011ChNmE6XFy1NmJiHkV4CuT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 557
+   },
+   "cost_usd": 0.000491
+  },
+  {
+   "family": "F",
+   "sample": 8,
+   "request_id": "req_011ChNmEKfHdnr3pY9ZKUh9T",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1329
+   },
+   "cost_usd": 0.000834
+  },
+  {
+   "family": "G",
+   "sample": 8,
+   "request_id": "req_011ChNmEmPrqeJmb6jv2TzDj",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1204
+   },
+   "cost_usd": 0.000775
+  },
+  {
+   "family": "H",
+   "sample": 8,
+   "request_id": "req_011ChNmFFbzcPb3Fa9sbSwUK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 999
+   },
+   "cost_usd": 0.000681
+  },
+  {
+   "family": "I",
+   "sample": 8,
+   "request_id": "req_011ChNmFh7u8eu6KnaNNmBC3",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 936
+   },
+   "cost_usd": 0.000641
+  },
+  {
+   "family": "A",
+   "sample": 9,
+   "request_id": "req_011ChNmG8AJ2PL8qASBJYpV4",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1437
+   },
+   "cost_usd": 0.000902
+  },
+  {
+   "family": "B",
+   "sample": 9,
+   "request_id": "req_011ChNmGjTKn57D6jEnbXsJz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1801
+   },
+   "cost_usd": 0.001089
+  },
+  {
+   "family": "C",
+   "sample": 9,
+   "request_id": "req_011ChNmHbT9f4tcKwJQTKGfo",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1117
+   },
+   "cost_usd": 0.000733
+  },
+  {
+   "family": "D",
+   "sample": 9,
+   "request_id": "req_011ChNmJ1qMPTomJbHbZqfu2",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1129
+   },
+   "cost_usd": 0.000739
+  },
+  {
+   "family": "E",
+   "sample": 9,
+   "request_id": "req_011ChNmJV9QSzc4q1AA1uFYL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1702
+   },
+   "cost_usd": 0.001063
+  },
+  {
+   "family": "F",
+   "sample": 9,
+   "request_id": "req_011ChNmK6f5s1v4UV62mFQDw",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 933
+   },
+   "cost_usd": 0.000636
+  },
+  {
+   "family": "G",
+   "sample": 9,
+   "request_id": "req_011ChNmKS87tfbwNC82DunkL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1825
+   },
+   "cost_usd": 0.001086
+  },
+  {
+   "family": "H",
+   "sample": 9,
+   "request_id": "req_011ChNmL3AmYn2RcJ2G27nkK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1292
+   },
+   "cost_usd": 0.000827
+  },
+  {
+   "family": "I",
+   "sample": 9,
+   "request_id": "req_011ChNmLYsCkt8NuLz5Ghtt8",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 1016
+   },
+   "cost_usd": 0.000681
+  },
+  {
+   "family": "A",
+   "sample": 10,
+   "request_id": "req_011ChNmLvPWsFPqDcqKNLTSd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 10,
+   "request_id": "req_011ChNmMbErT9tGCcVrEGPuk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001188
+  },
+  {
+   "family": "C",
+   "sample": 10,
+   "request_id": "req_011ChNmNND48qH1LcSxAPXCN",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1215
+   },
+   "cost_usd": 0.000782
+  },
+  {
+   "family": "D",
+   "sample": 10,
+   "request_id": "req_011ChNmNqYcQeLH15MX9nBwb",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "E",
+   "sample": 10,
+   "request_id": "req_011ChNmPaZjgC9v6AjkkNmxZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1178
+   },
+   "cost_usd": 0.000801
+  },
+  {
+   "family": "F",
+   "sample": 10,
+   "request_id": "req_011ChNmQ2oZYKUPM3PGmwo4h",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1019
+   },
+   "cost_usd": 0.000679
+  },
+  {
+   "family": "G",
+   "sample": 10,
+   "request_id": "req_011ChNmQQ21CDJrommeUzs41",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1579
+   },
+   "cost_usd": 0.000963
+  },
+  {
+   "family": "H",
+   "sample": 10,
+   "request_id": "req_011ChNmQxbpheWKFPYrvyefn",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1159
+   },
+   "cost_usd": 0.000761
+  },
+  {
+   "family": "I",
+   "sample": 10,
+   "request_id": "req_011ChNmRPzJAme4hFnXYBECt",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 863
+   },
+   "cost_usd": 0.000604
+  },
+  {
+   "family": "A",
+   "sample": 11,
+   "request_id": "req_011ChNmRk2orZUAKz9VkKjeh",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 11,
+   "request_id": "req_011ChNmSSXdJthx9Tegrf27M",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 775
+   },
+   "cost_usd": 0.000576
+  },
+  {
+   "family": "C",
+   "sample": 11,
+   "request_id": "req_011ChNmSj7285oUf24TqpTWY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1661
+   },
+   "cost_usd": 0.001005
+  },
+  {
+   "family": "D",
+   "sample": 11,
+   "request_id": "req_011ChNmTMDfv3JPUMB5Q9UzE",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1191
+   },
+   "cost_usd": 0.00077
+  },
+  {
+   "family": "E",
+   "sample": 11,
+   "request_id": "req_011ChNmToetromczRzov4NHv",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1082
+   },
+   "cost_usd": 0.000753
+  },
+  {
+   "family": "F",
+   "sample": 11,
+   "request_id": "req_011ChNmUD5YjnVrdqaR47xpA",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 865
+   },
+   "cost_usd": 0.000602
+  },
+  {
+   "family": "G",
+   "sample": 11,
+   "request_id": "req_011ChNmUWxLBoGdmtnoFU1af",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1563
+   },
+   "cost_usd": 0.000955
+  },
+  {
+   "family": "H",
+   "sample": 11,
+   "request_id": "req_011ChNmV7jcWse3KTqZgCWL5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1022
+   },
+   "cost_usd": 0.000692
+  },
+  {
+   "family": "I",
+   "sample": 11,
+   "request_id": "req_011ChNmVWS7AigxKa3ZGZNJ6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 991
+   },
+   "cost_usd": 0.000668
+  },
+  {
+   "family": "A",
+   "sample": 12,
+   "request_id": "req_011ChNmVtzR78Tv6CHTSJypz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1300
+   },
+   "cost_usd": 0.000833
+  },
+  {
+   "family": "B",
+   "sample": 12,
+   "request_id": "req_011ChNmWMqTXimgV2o29wcDL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1760
+   },
+   "cost_usd": 0.001068
+  },
+  {
+   "family": "C",
+   "sample": 12,
+   "request_id": "req_011ChNmWzRNXMqGcyjSjW38J",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1031
+   },
+   "cost_usd": 0.00069
+  },
+  {
+   "family": "D",
+   "sample": 12,
+   "request_id": "req_011ChNmXNrFg5CHs4ACudNXD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1124
+   },
+   "cost_usd": 0.000736
+  },
+  {
+   "family": "E",
+   "sample": 12,
+   "request_id": "req_011ChNmXngTvfm9QNdhU3eFt",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001212
+  },
+  {
+   "family": "F",
+   "sample": 12,
+   "request_id": "req_011ChNmYXAbh792rAV4QSEP6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 897
+   },
+   "cost_usd": 0.000618
+  },
+  {
+   "family": "G",
+   "sample": 12,
+   "request_id": "req_011ChNmYrddL9ds3CMkY1SKD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1548
+   },
+   "cost_usd": 0.000947
+  },
+  {
+   "family": "H",
+   "sample": 12,
+   "request_id": "req_011ChNmZRjT2oq9hx5H8SjPY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1226
+   },
+   "cost_usd": 0.000794
+  },
+  {
+   "family": "I",
+   "sample": 12,
+   "request_id": "req_011ChNmZtZFD6m9PevBavsuG",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 642
+   },
+   "cost_usd": 0.000494
+  },
+  {
+   "family": "A",
+   "sample": 13,
+   "request_id": "req_011ChNmaA4efWyCQXCaVHsnG",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1899
+   },
+   "cost_usd": 0.001133
+  },
+  {
+   "family": "B",
+   "sample": 13,
+   "request_id": "req_011ChNmap59LJVSJkt5TQbFa",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001188
+  },
+  {
+   "family": "C",
+   "sample": 13,
+   "request_id": "req_011ChNmbWz24rK9FCXgsEwX6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1617
+   },
+   "cost_usd": 0.000983
+  },
+  {
+   "family": "D",
+   "sample": 13,
+   "request_id": "req_011ChNmc8EZSf8cMsQq4UevH",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1466
+   },
+   "cost_usd": 0.000907
+  },
+  {
+   "family": "E",
+   "sample": 13,
+   "request_id": "req_011ChNmcg9SjXRwyVrhHhKVV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1152
+   },
+   "cost_usd": 0.000788
+  },
+  {
+   "family": "F",
+   "sample": 13,
+   "request_id": "req_011ChNmd7qHL5tgmajwYQz5t",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 969
+   },
+   "cost_usd": 0.000654
+  },
+  {
+   "family": "G",
+   "sample": 13,
+   "request_id": "req_011ChNmdVHckVY9z9uTiY5LT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1739
+   },
+   "cost_usd": 0.001043
+  },
+  {
+   "family": "H",
+   "sample": 13,
+   "request_id": "req_011ChNme5zS9XnAsEqEHQ2NR",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1462
+   },
+   "cost_usd": 0.000912
+  },
+  {
+   "family": "I",
+   "sample": 13,
+   "request_id": "req_011ChNmef6Wfo5eeT3zKLaeN",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 801
+   },
+   "cost_usd": 0.000573
+  },
+  {
+   "family": "A",
+   "sample": 14,
+   "request_id": "req_011ChNmexNpfryWSfjrD49eZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1728
+   },
+   "cost_usd": 0.001047
+  },
+  {
+   "family": "B",
+   "sample": 14,
+   "request_id": "req_011ChNmfZ9781UxoL7L97tgb",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1350
+   },
+   "cost_usd": 0.000863
+  },
+  {
+   "family": "C",
+   "sample": 14,
+   "request_id": "req_011ChNmg3wDqbzDtjBRGfwNM",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1480
+   },
+   "cost_usd": 0.000914
+  },
+  {
+   "family": "D",
+   "sample": 14,
+   "request_id": "req_011ChNmgbPZsDRZUxMNftQve",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1142
+   },
+   "cost_usd": 0.000745
+  },
+  {
+   "family": "E",
+   "sample": 14,
+   "request_id": "req_011ChNmh3YvoFbjg8LDtk1Qz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1925
+   },
+   "cost_usd": 0.001175
+  },
+  {
+   "family": "F",
+   "sample": 14,
+   "request_id": "req_011ChNmhjdgxqS15EuRuZWkT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 563
+   },
+   "cost_usd": 0.000451
+  },
+  {
+   "family": "G",
+   "sample": 14,
+   "request_id": "req_011ChNmhyeYtxKGqmzF8T7hc",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1069
+   },
+   "cost_usd": 0.000708
+  },
+  {
+   "family": "H",
+   "sample": 14,
+   "request_id": "req_011ChNmiNnat5H8GYegRchKy",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1300
+   },
+   "cost_usd": 0.000831
+  },
+  {
+   "family": "I",
+   "sample": 14,
+   "request_id": "req_011ChNmipUvhWbvhvkM2jjN9",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 729
+   },
+   "cost_usd": 0.000537
+  },
+  {
+   "family": "A",
+   "sample": 15,
+   "request_id": "req_011ChNmj6VqHbY4MuCivqEcK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1657
+   },
+   "cost_usd": 0.001012
+  },
+  {
+   "family": "B",
+   "sample": 15,
+   "request_id": "req_011ChNmjgr4e1AbsevMtvHKn",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1704
+   },
+   "cost_usd": 0.00104
+  },
+  {
+   "family": "C",
+   "sample": 15,
+   "request_id": "req_011ChNmkH6b3Ut7VSHeSK9Q7",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1774
+   },
+   "cost_usd": 0.001061
+  },
+  {
+   "family": "D",
+   "sample": 15,
+   "request_id": "req_011ChNmkwgKADGTc1dj2FCGG",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1529
+   },
+   "cost_usd": 0.000938
+  },
+  {
+   "family": "E",
+   "sample": 15,
+   "request_id": "req_011ChNmmVPoCQYtdn8KqCZey",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 707
+   },
+   "cost_usd": 0.000566
+  },
+  {
+   "family": "F",
+   "sample": 15,
+   "request_id": "req_011ChNmmoFbNW1nhtUT2XyQV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1337
+   },
+   "cost_usd": 0.000838
+  },
+  {
+   "family": "G",
+   "sample": 15,
+   "request_id": "req_011ChNmnJPHJdXr9FBqQuJDL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1468
+   },
+   "cost_usd": 0.000907
+  },
+  {
+   "family": "H",
+   "sample": 15,
+   "request_id": "req_011ChNmnrLA5Q575waNHbbTQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 945
+   },
+   "cost_usd": 0.000654
+  },
+  {
+   "family": "I",
+   "sample": 15,
+   "request_id": "req_011ChNmoDuvt7h7swXPmpW5W",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 547
+   },
+   "cost_usd": 0.000446
+  },
+  {
+   "family": "A",
+   "sample": 16,
+   "request_id": "req_011ChNmoToMDUXZaCUrwcboh",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 16,
+   "request_id": "req_011ChNmpANeDVBcqqYkwfbEi",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1641
+   },
+   "cost_usd": 0.001009
+  },
+  {
+   "family": "C",
+   "sample": 16,
+   "request_id": "req_011ChNmpknM2DBiVBGRjjh2S",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1516
+   },
+   "cost_usd": 0.000932
+  },
+  {
+   "family": "D",
+   "sample": 16,
+   "request_id": "req_011ChNmqKtu82ff7F8rCqX81",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 902
+   },
+   "cost_usd": 0.000625
+  },
+  {
+   "family": "E",
+   "sample": 16,
+   "request_id": "req_011ChNmqhsjnuSSif6ubaJcR",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1046
+   },
+   "cost_usd": 0.000735
+  },
+  {
+   "family": "F",
+   "sample": 16,
+   "request_id": "req_011ChNmr6meXJrraJ3ViKC3e",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 414
+   },
+   "cost_usd": 0.000377
+  },
+  {
+   "family": "G",
+   "sample": 16,
+   "request_id": "req_011ChNmrHzLVABFURYscYzn7",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1553
+   },
+   "cost_usd": 0.00095
+  },
+  {
+   "family": "H",
+   "sample": 16,
+   "request_id": "req_011ChNmrpz9r8hC2sTSintrm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 795
+   },
+   "cost_usd": 0.000579
+  },
+  {
+   "family": "I",
+   "sample": 16,
+   "request_id": "req_011ChNms9j2KP5HGTZ2TieAd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 822
+   },
+   "cost_usd": 0.000584
+  },
+  {
+   "family": "A",
+   "sample": 17,
+   "request_id": "req_011ChNmsV9abpkHZNdVjtksp",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 17,
+   "request_id": "req_011ChNmtCRnSJifXuL8Jsoca",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1461
+   },
+   "cost_usd": 0.000919
+  },
+  {
+   "family": "C",
+   "sample": 17,
+   "request_id": "req_011ChNmtk9kk7FBzk5xx7L8v",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1123
+   },
+   "cost_usd": 0.000736
+  },
+  {
+   "family": "D",
+   "sample": 17,
+   "request_id": "req_011ChNmuBymcX3b4w2LJZjEc",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1173
+   },
+   "cost_usd": 0.00076
+  },
+  {
+   "family": "E",
+   "sample": 17,
+   "request_id": "req_011ChNmuedtJM4Nm3bo5xwZw",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1372
+   },
+   "cost_usd": 0.000898
+  },
+  {
+   "family": "F",
+   "sample": 17,
+   "request_id": "req_011ChNmvA1EC9yekqPzjn3tL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1670
+   },
+   "cost_usd": 0.001005
+  },
+  {
+   "family": "G",
+   "sample": 17,
+   "request_id": "req_011ChNmvkUej5pYbBohz1xkZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1701
+   },
+   "cost_usd": 0.001024
+  },
+  {
+   "family": "H",
+   "sample": 17,
+   "request_id": "req_011ChNmwMkwGw98LEG31gHnH",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 321
+   },
+   "cost_usd": 0.000342
+  },
+  {
+   "family": "I",
+   "sample": 17,
+   "request_id": "req_011ChNmwVot6UqgzfAHV1qp6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 951
+   },
+   "cost_usd": 0.000648
+  },
+  {
+   "family": "A",
+   "sample": 18,
+   "request_id": "req_011ChNmwra3Hoz6trfb7CNAY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1241
+   },
+   "cost_usd": 0.000804
+  },
+  {
+   "family": "B",
+   "sample": 18,
+   "request_id": "req_011ChNmxHSGcP7pc789vqL8z",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1573
+   },
+   "cost_usd": 0.000975
+  },
+  {
+   "family": "C",
+   "sample": 18,
+   "request_id": "req_011ChNmxrsgVmqikavXf1jrC",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1587
+   },
+   "cost_usd": 0.000968
+  },
+  {
+   "family": "D",
+   "sample": 18,
+   "request_id": "req_011ChNmySaxKrAVT37ZNZHvV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1589
+   },
+   "cost_usd": 0.000968
+  },
+  {
+   "family": "E",
+   "sample": 18,
+   "request_id": "req_011ChNmz3B5XAQKJNgL7ycCq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1259
+   },
+   "cost_usd": 0.000842
+  },
+  {
+   "family": "F",
+   "sample": 18,
+   "request_id": "req_011ChNmzVW7YkTesLBrcuaNW",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 606
+   },
+   "cost_usd": 0.000473
+  },
+  {
+   "family": "G",
+   "sample": 18,
+   "request_id": "req_011ChNmzizTn8QXLPCkHeFYd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1504
+   },
+   "cost_usd": 0.000925
+  },
+  {
+   "family": "H",
+   "sample": 18,
+   "request_id": "req_011ChNn1GcymHsFXqEKm8e9E",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1037
+   },
+   "cost_usd": 0.0007
+  },
+  {
+   "family": "I",
+   "sample": 18,
+   "request_id": "req_011ChNn1gPV2hCQ7Wc3FLFN6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 955
+   },
+   "cost_usd": 0.00065
+  },
+  {
+   "family": "A",
+   "sample": 19,
+   "request_id": "req_011ChNn22gcCrxVwCC1sHo1V",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1782
+   },
+   "cost_usd": 0.001074
+  },
+  {
+   "family": "B",
+   "sample": 19,
+   "request_id": "req_011ChNn2cNQfknMj8npCduMQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1373
+   },
+   "cost_usd": 0.000875
+  },
+  {
+   "family": "C",
+   "sample": 19,
+   "request_id": "req_011ChNn36YK7KLVMJ7ZP6onU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1438
+   },
+   "cost_usd": 0.000893
+  },
+  {
+   "family": "D",
+   "sample": 19,
+   "request_id": "req_011ChNn3dQCipMJndiCyvdA6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1327
+   },
+   "cost_usd": 0.000838
+  },
+  {
+   "family": "E",
+   "sample": 19,
+   "request_id": "req_011ChNn48SCYC9f3hZ39tYpM",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1550
+   },
+   "cost_usd": 0.000987
+  },
+  {
+   "family": "F",
+   "sample": 19,
+   "request_id": "req_011ChNn4gzGnwNQfJ636PC3m",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1164
+   },
+   "cost_usd": 0.000752
+  },
+  {
+   "family": "G",
+   "sample": 19,
+   "request_id": "req_011ChNn58KGtMQmrkNWydR5p",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1516
+   },
+   "cost_usd": 0.000931
+  },
+  {
+   "family": "H",
+   "sample": 19,
+   "request_id": "req_011ChNn5fynHEKJ3bPfjSosM",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 910
+   },
+   "cost_usd": 0.000636
+  },
+  {
+   "family": "I",
+   "sample": 19,
+   "request_id": "req_011ChNn611mndGhPws7dzEUG",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 617
+   },
+   "cost_usd": 0.000481
+  },
+  {
+   "family": "A",
+   "sample": 20,
+   "request_id": "req_011ChNn6EmkhCUBsF8vSVSn2",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1820
+   },
+   "cost_usd": 0.001093
+  },
+  {
+   "family": "B",
+   "sample": 20,
+   "request_id": "req_011ChNn6s44XXihzSe72aYmr",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1546
+   },
+   "cost_usd": 0.000961
+  },
+  {
+   "family": "C",
+   "sample": 20,
+   "request_id": "req_011ChNn7QfasgQW8UsLGr83Q",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1648
+   },
+   "cost_usd": 0.000999
+  },
+  {
+   "family": "D",
+   "sample": 20,
+   "request_id": "req_011ChNn7zTq6r4Pj65UeCH6g",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "E",
+   "sample": 20,
+   "request_id": "req_011ChNn8m3DLo98hMCyhYAQW",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1036
+   },
+   "cost_usd": 0.00073
+  },
+  {
+   "family": "F",
+   "sample": 20,
+   "request_id": "req_011ChNn98YnkWj6WY1axnkLo",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1331
+   },
+   "cost_usd": 0.000835
+  },
+  {
+   "family": "G",
+   "sample": 20,
+   "request_id": "req_011ChNn9cWHhsRAGPghM4cLJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1854
+   },
+   "cost_usd": 0.0011
+  },
+  {
+   "family": "H",
+   "sample": 20,
+   "request_id": "req_011ChNnAGHttzpxuBXPxiwg6",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001181
+  },
+  {
+   "family": "I",
+   "sample": 20,
+   "request_id": "req_011ChNnAuhv5AFxygMAeeqrX",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 761
+   },
+   "cost_usd": 0.000553
+  },
+  {
+   "family": "A",
+   "sample": 21,
+   "request_id": "req_011ChNnBCn6AUoCRwpDGAeUp",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1448
+   },
+   "cost_usd": 0.000907
+  },
+  {
+   "family": "B",
+   "sample": 21,
+   "request_id": "req_011ChNnBi2UwDXRm9Jz1BpH5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1296
+   },
+   "cost_usd": 0.000836
+  },
+  {
+   "family": "C",
+   "sample": 21,
+   "request_id": "req_011ChNnCA7sYUkzvGNEWuegj",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1782
+   },
+   "cost_usd": 0.001066
+  },
+  {
+   "family": "D",
+   "sample": 21,
+   "request_id": "req_011ChNnCowDNe6WHNfXMmAXs",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1290
+   },
+   "cost_usd": 0.000819
+  },
+  {
+   "family": "E",
+   "sample": 21,
+   "request_id": "req_011ChNnDLXixSAGZN1WC3A6t",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1468
+   },
+   "cost_usd": 0.000946
+  },
+  {
+   "family": "F",
+   "sample": 21,
+   "request_id": "req_011ChNnDtx7VtfxoaPRLU5Sk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 847
+   },
+   "cost_usd": 0.000593
+  },
+  {
+   "family": "G",
+   "sample": 21,
+   "request_id": "req_011ChNnEDZZ57amHewRHDQVM",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1970
+   },
+   "cost_usd": 0.001158
+  },
+  {
+   "family": "H",
+   "sample": 21,
+   "request_id": "req_011ChNnEusCnDzNKSoqmbhpn",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 474
+   },
+   "cost_usd": 0.000418
+  },
+  {
+   "family": "I",
+   "sample": 21,
+   "request_id": "req_011ChNnF7i6HMUw7x6fcP4Qi",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 718
+   },
+   "cost_usd": 0.000532
+  },
+  {
+   "family": "A",
+   "sample": 22,
+   "request_id": "req_011ChNnFQi3KiBvkPKDuPDCF",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1532
+   },
+   "cost_usd": 0.000949
+  },
+  {
+   "family": "B",
+   "sample": 22,
+   "request_id": "req_011ChNnFufaW7omSvi5igX8p",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1313
+   },
+   "cost_usd": 0.000845
+  },
+  {
+   "family": "C",
+   "sample": 22,
+   "request_id": "req_011ChNnGMSNXefoNoiV4nuCk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1354
+   },
+   "cost_usd": 0.000852
+  },
+  {
+   "family": "D",
+   "sample": 22,
+   "request_id": "req_011ChNnGqvdreUgNNeRtgjdK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1452
+   },
+   "cost_usd": 0.0009
+  },
+  {
+   "family": "E",
+   "sample": 22,
+   "request_id": "req_011ChNnHRVya4c8Db92WR1JN",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1285
+   },
+   "cost_usd": 0.000855
+  },
+  {
+   "family": "F",
+   "sample": 22,
+   "request_id": "req_011ChNnHv5SsZXBcg41eq5ho",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 994
+   },
+   "cost_usd": 0.000667
+  },
+  {
+   "family": "G",
+   "sample": 22,
+   "request_id": "req_011ChNnJGXWEKrgJZX2yKRpi",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001173
+  },
+  {
+   "family": "H",
+   "sample": 22,
+   "request_id": "req_011ChNnJzV8faBe9D5nJF3bb",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1637
+   },
+   "cost_usd": 0.001
+  },
+  {
+   "family": "I",
+   "sample": 22,
+   "request_id": "req_011ChNnKcpRXQxoNaXdyohkV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 784
+   },
+   "cost_usd": 0.000565
+  },
+  {
+   "family": "A",
+   "sample": 23,
+   "request_id": "req_011ChNnKweFTbCiz1u8KwnBU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 23,
+   "request_id": "req_011ChNnLevhBuoQxpKwqzmuV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001188
+  },
+  {
+   "family": "C",
+   "sample": 23,
+   "request_id": "req_011ChNnMLwzov5XHcxW635pe",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1531
+   },
+   "cost_usd": 0.00094
+  },
+  {
+   "family": "D",
+   "sample": 23,
+   "request_id": "req_011ChNnMvrgnNhG1jVCKXRSi",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1626
+   },
+   "cost_usd": 0.000987
+  },
+  {
+   "family": "E",
+   "sample": 23,
+   "request_id": "req_011ChNnNZudddQJt9UUuHdXg",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1138
+   },
+   "cost_usd": 0.000781
+  },
+  {
+   "family": "F",
+   "sample": 23,
+   "request_id": "req_011ChNnP1SJ1nZphiNmbXLgX",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 682
+   },
+   "cost_usd": 0.000511
+  },
+  {
+   "family": "G",
+   "sample": 23,
+   "request_id": "req_011ChNnPGeaZwi9qYhSdWMCs",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1553
+   },
+   "cost_usd": 0.00095
+  },
+  {
+   "family": "H",
+   "sample": 23,
+   "request_id": "req_011ChNnPp4TSwv6n9XKVSyC5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 776
+   },
+   "cost_usd": 0.000569
+  },
+  {
+   "family": "I",
+   "sample": 23,
+   "request_id": "req_011ChNnQ8M3yjNyhLaEAmKLH",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 518
+   },
+   "cost_usd": 0.000432
+  },
+  {
+   "family": "A",
+   "sample": 24,
+   "request_id": "req_011ChNnQLTp27JQ8YSTiNB9Q",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 24,
+   "request_id": "req_011ChNnR2MAwnZSHcStKSdyz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1339
+   },
+   "cost_usd": 0.000858
+  },
+  {
+   "family": "C",
+   "sample": 24,
+   "request_id": "req_011ChNnRVVZEafBK1udynJ1f",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1415
+   },
+   "cost_usd": 0.000882
+  },
+  {
+   "family": "D",
+   "sample": 24,
+   "request_id": "req_011ChNnS1bJfE2excH79ZNT9",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1412
+   },
+   "cost_usd": 0.00088
+  },
+  {
+   "family": "E",
+   "sample": 24,
+   "request_id": "req_011ChNnSYo2NR9MEuua8pfXi",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 951
+   },
+   "cost_usd": 0.000688
+  },
+  {
+   "family": "F",
+   "sample": 24,
+   "request_id": "req_011ChNnSv4woCTqbFs8PiUpZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 879
+   },
+   "cost_usd": 0.000609
+  },
+  {
+   "family": "G",
+   "sample": 24,
+   "request_id": "req_011ChNnTF8BBkbpgHmrH3jQm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1687
+   },
+   "cost_usd": 0.001017
+  },
+  {
+   "family": "H",
+   "sample": 24,
+   "request_id": "req_011ChNnTqNTEGDV8JFNqVZrq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 910
+   },
+   "cost_usd": 0.000636
+  },
+  {
+   "family": "I",
+   "sample": 24,
+   "request_id": "req_011ChNnUBiJxEu39acZDrppk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 874
+   },
+   "cost_usd": 0.00061
+  },
+  {
+   "family": "A",
+   "sample": 25,
+   "request_id": "req_011ChNnUWSwDTTr8UUMrmi9k",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 25,
+   "request_id": "req_011ChNnVDXUZmNdXk3VkQg6s",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1902
+   },
+   "cost_usd": 0.001139
+  },
+  {
+   "family": "C",
+   "sample": 25,
+   "request_id": "req_011ChNnVtEtiJcWfEJhBnj7Y",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1104
+   },
+   "cost_usd": 0.000727
+  },
+  {
+   "family": "D",
+   "sample": 25,
+   "request_id": "req_011ChNnWKYQexYQdUZRrNc2W",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1203
+   },
+   "cost_usd": 0.000776
+  },
+  {
+   "family": "E",
+   "sample": 25,
+   "request_id": "req_011ChNnWmQf6cmBdq2Dzu5TU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1943
+   },
+   "cost_usd": 0.001184
+  },
+  {
+   "family": "F",
+   "sample": 25,
+   "request_id": "req_011ChNnXTuEZAT27tAgadJgb",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 377
+   },
+   "cost_usd": 0.000358
+  },
+  {
+   "family": "G",
+   "sample": 25,
+   "request_id": "req_011ChNnXdbt4jtzqhXGYpdK1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1634
+   },
+   "cost_usd": 0.00099
+  },
+  {
+   "family": "H",
+   "sample": 25,
+   "request_id": "req_011ChNnYD8VpvKphzXnLDyNJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1136
+   },
+   "cost_usd": 0.000749
+  },
+  {
+   "family": "I",
+   "sample": 25,
+   "request_id": "req_011ChNnYdetgq65qifSbpsPd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 622
+   },
+   "cost_usd": 0.000484
+  },
+  {
+   "family": "A",
+   "sample": 26,
+   "request_id": "req_011ChNnYtLBLq9ufRwPnEsx9",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 26,
+   "request_id": "req_011ChNnZasVApgThmSH9oR2r",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 838
+   },
+   "cost_usd": 0.000607
+  },
+  {
+   "family": "C",
+   "sample": 26,
+   "request_id": "req_011ChNnZv4tencWrtLRA4eZs",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1394
+   },
+   "cost_usd": 0.000871
+  },
+  {
+   "family": "D",
+   "sample": 26,
+   "request_id": "req_011ChNnaTCPyJ3tNW4U1GdEZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1257
+   },
+   "cost_usd": 0.000803
+  },
+  {
+   "family": "E",
+   "sample": 26,
+   "request_id": "req_011ChNnawrL6MR5kAai2FaEU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1445
+   },
+   "cost_usd": 0.000935
+  },
+  {
+   "family": "F",
+   "sample": 26,
+   "request_id": "req_011ChNnbUQMX6q58KdZGzyvf",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1027
+   },
+   "cost_usd": 0.000683
+  },
+  {
+   "family": "G",
+   "sample": 26,
+   "request_id": "req_011ChNnbrk2KuKScXDrnzakF",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001173
+  },
+  {
+   "family": "H",
+   "sample": 26,
+   "request_id": "req_011ChNncd52h75c19jagvWAJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1069
+   },
+   "cost_usd": 0.000716
+  },
+  {
+   "family": "I",
+   "sample": 26,
+   "request_id": "req_011ChNnd3NkmuVg1umsxhZCs",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 1229
+   },
+   "cost_usd": 0.000787
+  },
+  {
+   "family": "A",
+   "sample": 27,
+   "request_id": "req_011ChNndW6c74oVHz5GwtKB7",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1324
+   },
+   "cost_usd": 0.000845
+  },
+  {
+   "family": "B",
+   "sample": 27,
+   "request_id": "req_011ChNndykkpsVMKvURPQATx",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1183
+   },
+   "cost_usd": 0.00078
+  },
+  {
+   "family": "C",
+   "sample": 27,
+   "request_id": "req_011ChNneNWE7rmbmQit79Uvk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1661
+   },
+   "cost_usd": 0.001005
+  },
+  {
+   "family": "D",
+   "sample": 27,
+   "request_id": "req_011ChNneywCYngQQPQtetgGK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1965
+   },
+   "cost_usd": 0.001156
+  },
+  {
+   "family": "E",
+   "sample": 27,
+   "request_id": "req_011ChNnfh5xM45w2AdqR1pf4",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 935
+   },
+   "cost_usd": 0.00068
+  },
+  {
+   "family": "F",
+   "sample": 27,
+   "request_id": "req_011ChNng2pbptF57svKbvq6G",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 776
+   },
+   "cost_usd": 0.000558
+  },
+  {
+   "family": "G",
+   "sample": 27,
+   "request_id": "req_011ChNngJmJVNUU6dHSc3Ui4",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1823
+   },
+   "cost_usd": 0.001085
+  },
+  {
+   "family": "H",
+   "sample": 27,
+   "request_id": "req_011ChNngxp3AGJZ3QA9akbsA",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1426
+   },
+   "cost_usd": 0.000894
+  },
+  {
+   "family": "I",
+   "sample": 27,
+   "request_id": "req_011ChNnhTpoNPtXpZhEg8UDS",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 768
+   },
+   "cost_usd": 0.000557
+  },
+  {
+   "family": "A",
+   "sample": 28,
+   "request_id": "req_011ChNnhkgpB9yYp8uDPc9Qr",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1985
+   },
+   "cost_usd": 0.001176
+  },
+  {
+   "family": "B",
+   "sample": 28,
+   "request_id": "req_011ChNniQcqpd2kMAoE54Zba",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1569
+   },
+   "cost_usd": 0.000973
+  },
+  {
+   "family": "C",
+   "sample": 28,
+   "request_id": "req_011ChNnizLcqwjmPDpPube2V",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1235
+   },
+   "cost_usd": 0.000792
+  },
+  {
+   "family": "D",
+   "sample": 28,
+   "request_id": "req_011ChNnjUbV94LE3sty69mGt",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1624
+   },
+   "cost_usd": 0.000986
+  },
+  {
+   "family": "E",
+   "sample": 28,
+   "request_id": "req_011ChNnk4HXKfv2sTdDsWNvh",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1221
+   },
+   "cost_usd": 0.000823
+  },
+  {
+   "family": "F",
+   "sample": 28,
+   "request_id": "req_011ChNnkX3MbC2c5T3c2QRLX",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1427
+   },
+   "cost_usd": 0.000883
+  },
+  {
+   "family": "G",
+   "sample": 28,
+   "request_id": "req_011ChNnm2Nhpgkw4phHEjLaB",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1521
+   },
+   "cost_usd": 0.000934
+  },
+  {
+   "family": "H",
+   "sample": 28,
+   "request_id": "req_011ChNnmcJtf6oh7tAaddocB",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 970
+   },
+   "cost_usd": 0.000666
+  },
+  {
+   "family": "I",
+   "sample": 28,
+   "request_id": "req_011ChNnmxjTZ6t2Y4zkxLNMR",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 667
+   },
+   "cost_usd": 0.000506
+  },
+  {
+   "family": "A",
+   "sample": 29,
+   "request_id": "req_011ChNnnCf7yDb4UDy14qpce",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 29,
+   "request_id": "req_011ChNnnsXThw2R63fn5h5Ax",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1421
+   },
+   "cost_usd": 0.000899
+  },
+  {
+   "family": "C",
+   "sample": 29,
+   "request_id": "req_011ChNnoNNJKDt76F9oKoJga",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1771
+   },
+   "cost_usd": 0.00106
+  },
+  {
+   "family": "D",
+   "sample": 29,
+   "request_id": "req_011ChNnp2UkQbqj5NeZaHTTY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1060
+   },
+   "cost_usd": 0.000704
+  },
+  {
+   "family": "E",
+   "sample": 29,
+   "request_id": "req_011ChNnpTKEi4qQV6euNdoVH",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 719
+   },
+   "cost_usd": 0.000572
+  },
+  {
+   "family": "F",
+   "sample": 29,
+   "request_id": "req_011ChNnpjhDxfKo52YuFJips",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 788
+   },
+   "cost_usd": 0.000564
+  },
+  {
+   "family": "G",
+   "sample": 29,
+   "request_id": "req_011ChNnq3yJsAMNN9H8XQGxd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1670
+   },
+   "cost_usd": 0.001008
+  },
+  {
+   "family": "H",
+   "sample": 29,
+   "request_id": "req_011ChNnqhpPqm7ioiFUp86UK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 927
+   },
+   "cost_usd": 0.000645
+  },
+  {
+   "family": "I",
+   "sample": 29,
+   "request_id": "req_011ChNnr4TMsYEM8pypcDfp3",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 1328
+   },
+   "cost_usd": 0.000837
+  },
+  {
+   "family": "A",
+   "sample": 30,
+   "request_id": "req_011ChNnrXTa6XS2uDfokd5Rv",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1721
+   },
+   "cost_usd": 0.001044
+  },
+  {
+   "family": "B",
+   "sample": 30,
+   "request_id": "req_011ChNns7YgfR11UDG2zThJY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1223
+   },
+   "cost_usd": 0.0008
+  },
+  {
+   "family": "C",
+   "sample": 30,
+   "request_id": "req_011ChNnsYPfcxsetvMTpWGmf",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1517
+   },
+   "cost_usd": 0.000933
+  },
+  {
+   "family": "D",
+   "sample": 30,
+   "request_id": "req_011ChNnt8vJE9Krbm6qa4i7T",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1359
+   },
+   "cost_usd": 0.000853
+  },
+  {
+   "family": "E",
+   "sample": 30,
+   "request_id": "req_011ChNnteu6zpbYKBfGFgh4B",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 732
+   },
+   "cost_usd": 0.000578
+  },
+  {
+   "family": "F",
+   "sample": 30,
+   "request_id": "req_011ChNntvzEH7oH1dYMhzyXT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1126
+   },
+   "cost_usd": 0.000733
+  },
+  {
+   "family": "G",
+   "sample": 30,
+   "request_id": "req_011ChNnuLV6peBk6vU9dhBU1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1704
+   },
+   "cost_usd": 0.001025
+  },
+  {
+   "family": "H",
+   "sample": 30,
+   "request_id": "req_011ChNnuxV4ALrgnLUMZGb3N",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1322
+   },
+   "cost_usd": 0.000842
+  },
+  {
+   "family": "I",
+   "sample": 30,
+   "request_id": "req_011ChNnvS3zq36uySEFFv8LW",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 743
+   },
+   "cost_usd": 0.000544
+  },
+  {
+   "family": "A",
+   "sample": 31,
+   "request_id": "req_011ChNnviKYcfjrRwxq1sutk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1575
+   },
+   "cost_usd": 0.000971
+  },
+  {
+   "family": "B",
+   "sample": 31,
+   "request_id": "req_011ChNnwGQqY8of5MHzWd66D",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1557
+   },
+   "cost_usd": 0.000967
+  },
+  {
+   "family": "C",
+   "sample": 31,
+   "request_id": "req_011ChNnwqCJoLapTnGPUWKzD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1824
+   },
+   "cost_usd": 0.001087
+  },
+  {
+   "family": "D",
+   "sample": 31,
+   "request_id": "req_011ChNnxXroKafNG2L9DQkVQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1582
+   },
+   "cost_usd": 0.000965
+  },
+  {
+   "family": "E",
+   "sample": 31,
+   "request_id": "req_011ChNny8wS4CSVBUqsziHis",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1228
+   },
+   "cost_usd": 0.000826
+  },
+  {
+   "family": "F",
+   "sample": 31,
+   "request_id": "req_011ChNnyacmQ6mGzA7mLfw3R",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 311
+   },
+   "cost_usd": 0.000325
+  },
+  {
+   "family": "G",
+   "sample": 31,
+   "request_id": "req_011ChNnyjJQpC55ct7pinPeZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1420
+   },
+   "cost_usd": 0.000883
+  },
+  {
+   "family": "H",
+   "sample": 31,
+   "request_id": "req_011ChNnzFSdggM2yZVjXuKRB",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1991
+   },
+   "cost_usd": 0.001177
+  },
+  {
+   "family": "I",
+   "sample": 31,
+   "request_id": "req_011ChNnzxwUEiJB9Aqk1ypTJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 622
+   },
+   "cost_usd": 0.000484
+  },
+  {
+   "family": "A",
+   "sample": 32,
+   "request_id": "req_011ChNo1DJfjc2HgRWUPygX1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001183
+  },
+  {
+   "family": "B",
+   "sample": 32,
+   "request_id": "req_011ChNo1usx3uu8dvi4Bvqcz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1830
+   },
+   "cost_usd": 0.001103
+  },
+  {
+   "family": "C",
+   "sample": 32,
+   "request_id": "req_011ChNo2ZNwaPCR5xFw5q4yp",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "D",
+   "sample": 32,
+   "request_id": "req_011ChNo3Hmry7cbFGsdnHEcS",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1981
+   },
+   "cost_usd": 0.001164
+  },
+  {
+   "family": "E",
+   "sample": 32,
+   "request_id": "req_011ChNo42MSn48AzJJ4RmFHA",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 499
+   },
+   "cost_usd": 0.000462
+  },
+  {
+   "family": "F",
+   "sample": 32,
+   "request_id": "req_011ChNo4Eka8JSg4U75F8cDd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1007
+   },
+   "cost_usd": 0.000673
+  },
+  {
+   "family": "G",
+   "sample": 32,
+   "request_id": "req_011ChNo4dGu4RNpbsUC8FtMR",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1407
+   },
+   "cost_usd": 0.000877
+  },
+  {
+   "family": "H",
+   "sample": 32,
+   "request_id": "req_011ChNo58Pch8ZsjRrkPYVmK",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1390
+   },
+   "cost_usd": 0.000876
+  },
+  {
+   "family": "I",
+   "sample": 32,
+   "request_id": "req_011ChNo5fAXcPg3y617SMcBZ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 986
+   },
+   "cost_usd": 0.000666
+  },
+  {
+   "family": "A",
+   "sample": 33,
+   "request_id": "req_011ChNo62xiUUD8ToHkT23wV",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1344
+   },
+   "cost_usd": 0.000855
+  },
+  {
+   "family": "B",
+   "sample": 33,
+   "request_id": "req_011ChNo6XG47mEKcXjFcHzHS",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1279
+   },
+   "cost_usd": 0.000828
+  },
+  {
+   "family": "C",
+   "sample": 33,
+   "request_id": "req_011ChNo6yHyP1TUPiM3p5xe1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1727
+   },
+   "cost_usd": 0.001038
+  },
+  {
+   "family": "D",
+   "sample": 33,
+   "request_id": "req_011ChNo7cCjkDZY8saBSVuSU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1241
+   },
+   "cost_usd": 0.000794
+  },
+  {
+   "family": "E",
+   "sample": 33,
+   "request_id": "req_011ChNo85DwnDsA3De13DEz3",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001212
+  },
+  {
+   "family": "F",
+   "sample": 33,
+   "request_id": "req_011ChNo8nUeZAdHNaUb3HGn5",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1313
+   },
+   "cost_usd": 0.000826
+  },
+  {
+   "family": "G",
+   "sample": 33,
+   "request_id": "req_011ChNo9G1NE2W3TK83yG6Xo",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1465
+   },
+   "cost_usd": 0.000906
+  },
+  {
+   "family": "H",
+   "sample": 33,
+   "request_id": "req_011ChNo9o1S5KrNhFEgF9ZTn",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1431
+   },
+   "cost_usd": 0.000897
+  },
+  {
+   "family": "I",
+   "sample": 33,
+   "request_id": "req_011ChNoAKMJeZmmq4Rwv8PwE",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 1020
+   },
+   "cost_usd": 0.000683
+  },
+  {
+   "family": "A",
+   "sample": 34,
+   "request_id": "req_011ChNoAhW4teDkeyKKXvCDv",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1824
+   },
+   "cost_usd": 0.001095
+  },
+  {
+   "family": "B",
+   "sample": 34,
+   "request_id": "req_011ChNoBMESkuqpQ1aYXVnzu",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1706
+   },
+   "cost_usd": 0.001041
+  },
+  {
+   "family": "C",
+   "sample": 34,
+   "request_id": "req_011ChNoBxB9SuTayK2LyHgpp",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1538
+   },
+   "cost_usd": 0.000944
+  },
+  {
+   "family": "D",
+   "sample": 34,
+   "request_id": "req_011ChNoCVqtzjPZVQWSQQHwq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "E",
+   "sample": 34,
+   "request_id": "req_011ChNoDF7eYqcVS8rmV9gkm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1449
+   },
+   "cost_usd": 0.000937
+  },
+  {
+   "family": "F",
+   "sample": 34,
+   "request_id": "req_011ChNoDnZWLRusETzKmiHqJ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1465
+   },
+   "cost_usd": 0.000902
+  },
+  {
+   "family": "G",
+   "sample": 34,
+   "request_id": "req_011ChNoEHKdSXP6xBLhoiXK1",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1920
+   },
+   "cost_usd": 0.001133
+  },
+  {
+   "family": "H",
+   "sample": 34,
+   "request_id": "req_011ChNoEwpQDSWPiiPkXvUJF",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1269
+   },
+   "cost_usd": 0.000816
+  },
+  {
+   "family": "I",
+   "sample": 34,
+   "request_id": "req_011ChNoFRTJpKC2joLbuQHrh",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 876
+   },
+   "cost_usd": 0.000611
+  },
+  {
+   "family": "A",
+   "sample": 35,
+   "request_id": "req_011ChNoFkhwFVtcfYwgMSs9h",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1363
+   },
+   "cost_usd": 0.000865
+  },
+  {
+   "family": "B",
+   "sample": 35,
+   "request_id": "req_011ChNoGEciVy5CrzbCW5RqL",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 924
+   },
+   "cost_usd": 0.00065
+  },
+  {
+   "family": "C",
+   "sample": 35,
+   "request_id": "req_011ChNoGabksoZQEYjtYeu5V",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1631
+   },
+   "cost_usd": 0.00099
+  },
+  {
+   "family": "D",
+   "sample": 35,
+   "request_id": "req_011ChNoHBVDzXn9FZfwTDHzX",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001174
+  },
+  {
+   "family": "E",
+   "sample": 35,
+   "request_id": "req_011ChNoHvcoT3iJcHmtqHhGe",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1228
+   },
+   "cost_usd": 0.000826
+  },
+  {
+   "family": "F",
+   "sample": 35,
+   "request_id": "req_011ChNoJQ639b6oocmYP6UcT",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1586
+   },
+   "cost_usd": 0.000963
+  },
+  {
+   "family": "G",
+   "sample": 35,
+   "request_id": "req_011ChNoJvri78xL5gWpuhDWG",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1591
+   },
+   "cost_usd": 0.000969
+  },
+  {
+   "family": "H",
+   "sample": 35,
+   "request_id": "req_011ChNoKY62RXLZXFGgm9VXk",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1128
+   },
+   "cost_usd": 0.000745
+  },
+  {
+   "family": "I",
+   "sample": 35,
+   "request_id": "req_011ChNoKws2A1kSb9t2tQCuY",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 690
+   },
+   "cost_usd": 0.000518
+  },
+  {
+   "family": "A",
+   "sample": 36,
+   "request_id": "req_011ChNoLDxeLo44d95mfAb5B",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1866
+   },
+   "cost_usd": 0.001116
+  },
+  {
+   "family": "B",
+   "sample": 36,
+   "request_id": "req_011ChNoLqdk9oHphHqr9og8Q",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 2000
+   },
+   "cost_usd": 0.001188
+  },
+  {
+   "family": "C",
+   "sample": 36,
+   "request_id": "req_011ChNoMVPMnU2VudE8ZweTq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1431
+   },
+   "cost_usd": 0.00089
+  },
+  {
+   "family": "D",
+   "sample": 36,
+   "request_id": "req_011ChNoN29Y3Ka2VeGxg77xD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 784
+   },
+   "cost_usd": 0.000566
+  },
+  {
+   "family": "E",
+   "sample": 36,
+   "request_id": "req_011ChNoNLvte86bQJ6t3GPvn",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 980
+   },
+   "cost_usd": 0.000702
+  },
+  {
+   "family": "F",
+   "sample": 36,
+   "request_id": "req_011ChNoNhaN9TCUE4vRnGg9M",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 911
+   },
+   "cost_usd": 0.000625
+  },
+  {
+   "family": "G",
+   "sample": 36,
+   "request_id": "req_011ChNoP42g3WyGhus4Mapqy",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1895
+   },
+   "cost_usd": 0.001121
+  },
+  {
+   "family": "H",
+   "sample": 36,
+   "request_id": "req_011ChNoPjFqtnMHsJqXiMgsp",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1076
+   },
+   "cost_usd": 0.000719
+  },
+  {
+   "family": "I",
+   "sample": 36,
+   "request_id": "req_011ChNoQA1NqCBVLpaUanzVX",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 868
+   },
+   "cost_usd": 0.000607
+  },
+  {
+   "family": "A",
+   "sample": 37,
+   "request_id": "req_011ChNoQWn3XgHg661Y4e5hx",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1516
+   },
+   "cost_usd": 0.000941
+  },
+  {
+   "family": "B",
+   "sample": 37,
+   "request_id": "req_011ChNoR4wZVUBMYv95rZnAv",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1847
+   },
+   "cost_usd": 0.001112
+  },
+  {
+   "family": "C",
+   "sample": 37,
+   "request_id": "req_011ChNoRge9FqBZaqTjbJ1SU",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1549
+   },
+   "cost_usd": 0.000949
+  },
+  {
+   "family": "D",
+   "sample": 37,
+   "request_id": "req_011ChNoSFpgErdJJvn4WTEqg",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1140
+   },
+   "cost_usd": 0.000744
+  },
+  {
+   "family": "E",
+   "sample": 37,
+   "request_id": "req_011ChNoShewonVfbw2bVDb1o",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1003
+   },
+   "cost_usd": 0.000714
+  },
+  {
+   "family": "F",
+   "sample": 37,
+   "request_id": "req_011ChNoT5LfqTfuu6bHzP9ap",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1214
+   },
+   "cost_usd": 0.000777
+  },
+  {
+   "family": "G",
+   "sample": 37,
+   "request_id": "req_011ChNoTWFNnr1884oSZUAhP",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1665
+   },
+   "cost_usd": 0.001006
+  },
+  {
+   "family": "H",
+   "sample": 37,
+   "request_id": "req_011ChNoU7k4TJywQaRYf3whx",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 516
+   },
+   "cost_usd": 0.000439
+  },
+  {
+   "family": "I",
+   "sample": 37,
+   "request_id": "req_011ChNoUL9RvQdEqQ6PSxn69",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 850
+   },
+   "cost_usd": 0.000598
+  },
+  {
+   "family": "A",
+   "sample": 38,
+   "request_id": "req_011ChNoUe5SweewKtTmo4CB9",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1571
+   },
+   "cost_usd": 0.000969
+  },
+  {
+   "family": "B",
+   "sample": 38,
+   "request_id": "req_011ChNoVBiTNgN6hfpoFbSXm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1022
+   },
+   "cost_usd": 0.000699
+  },
+  {
+   "family": "C",
+   "sample": 38,
+   "request_id": "req_011ChNoVbJ3JJ4vMhcVK8Emc",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 979
+   },
+   "cost_usd": 0.000664
+  },
+  {
+   "family": "D",
+   "sample": 38,
+   "request_id": "req_011ChNoVxM52xRPgK5k5wKk2",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1787
+   },
+   "cost_usd": 0.001068
+  },
+  {
+   "family": "E",
+   "sample": 38,
+   "request_id": "req_011ChNoWahr16pbBYrYMZaeo",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1521
+   },
+   "cost_usd": 0.000973
+  },
+  {
+   "family": "F",
+   "sample": 38,
+   "request_id": "req_011ChNoXAdHETwviqLfV2Yxf",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 1260
+   },
+   "cost_usd": 0.0008
+  },
+  {
+   "family": "G",
+   "sample": 38,
+   "request_id": "req_011ChNoXdEBCTFKPEeYByven",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1137
+   },
+   "cost_usd": 0.000742
+  },
+  {
+   "family": "H",
+   "sample": 38,
+   "request_id": "req_011ChNoY55Bac9XPHuXVBnUQ",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1840
+   },
+   "cost_usd": 0.001101
+  },
+  {
+   "family": "I",
+   "sample": 38,
+   "request_id": "req_011ChNoYjCPBW4SwxBzrfhjz",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 798
+   },
+   "cost_usd": 0.000572
+  },
+  {
+   "family": "A",
+   "sample": 39,
+   "request_id": "req_011ChNoZ32gFT3GZwkm8QxMD",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 1903
+   },
+   "cost_usd": 0.001135
+  },
+  {
+   "family": "B",
+   "sample": 39,
+   "request_id": "req_011ChNoZjZyrbafKJrJXimAm",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 1771
+   },
+   "cost_usd": 0.001074
+  },
+  {
+   "family": "C",
+   "sample": 39,
+   "request_id": "req_011ChNoaM6twKGmLrApzW95q",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 1952
+   },
+   "cost_usd": 0.001151
+  },
+  {
+   "family": "D",
+   "sample": 39,
+   "request_id": "req_011ChNob6BFQ73VtHd8myT3L",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 1336
+   },
+   "cost_usd": 0.000842
+  },
+  {
+   "family": "E",
+   "sample": 39,
+   "request_id": "req_011ChNobdX9hG5jYZRMk9Rmq",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 1404
+   },
+   "cost_usd": 0.000914
+  },
+  {
+   "family": "F",
+   "sample": 39,
+   "request_id": "req_011ChNoc84t4PYNw8n2mBaEt",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 329
+   },
+   "cost_usd": 0.000334
+  },
+  {
+   "family": "G",
+   "sample": 39,
+   "request_id": "req_011ChNocHPTjJsh6NCiPeYnR",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 1424
+   },
+   "cost_usd": 0.000885
+  },
+  {
+   "family": "H",
+   "sample": 39,
+   "request_id": "req_011ChNocojqxR3CHMi3FiRZa",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 1119
+   },
+   "cost_usd": 0.000741
+  },
+  {
+   "family": "I",
+   "sample": 39,
+   "request_id": "req_011ChNodE7J913WJucZedQd4",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 828
+   },
+   "cost_usd": 0.000587
+  },
+  {
+   "family": "A",
+   "sample": 0,
+   "request_id": "req_011ChNodY4Hbh9BkkKptcbTz",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 647
+   },
+   "cost_usd": 0.010138
+  },
+  {
+   "family": "B",
+   "sample": 0,
+   "request_id": "req_011ChNoe5UupWb866yb1v1fi",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 379
+   },
+   "cost_usd": 0.007554
+  },
+  {
+   "family": "C",
+   "sample": 0,
+   "request_id": "req_011ChNoeQxgpYDmXvudbeBFZ",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 656
+   },
+   "cost_usd": 0.01005
+  },
+  {
+   "family": "D",
+   "sample": 0,
+   "request_id": "req_011ChNoevKHF5qsQMBhynDZo",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 623
+   },
+   "cost_usd": 0.00971
+  },
+  {
+   "family": "E",
+   "sample": 0,
+   "request_id": "req_011ChNofN7oZ6PqbHPrBSZX8",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 654
+   },
+   "cost_usd": 0.010784
+  },
+  {
+   "family": "F",
+   "sample": 0,
+   "request_id": "req_011ChNofp9UUPoGKkb5fGKg3",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 730
+   },
+   "cost_usd": 0.010696
+  },
+  {
+   "family": "G",
+   "sample": 0,
+   "request_id": "req_011ChNogTFeRd4rieVGMaK6k",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 651
+   },
+   "cost_usd": 0.009972
+  },
+  {
+   "family": "H",
+   "sample": 0,
+   "request_id": "req_011ChNogtCaewnHn92ZuX1cA",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 549
+   },
+   "cost_usd": 0.009114
+  },
+  {
+   "family": "I",
+   "sample": 0,
+   "request_id": "req_011ChNohNUhTouVrjs2GUp3z",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 463
+   },
+   "cost_usd": 0.008084
+  },
+  {
+   "family": "A",
+   "sample": 1,
+   "request_id": "req_011ChNohiYvo3pzvmtDUKbMP",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 611
+   },
+   "cost_usd": 0.009778
+  },
+  {
+   "family": "B",
+   "sample": 1,
+   "request_id": "req_011ChNoiFFe662Z5Nf66ThuL",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 674
+   },
+   "cost_usd": 0.010504
+  },
+  {
+   "family": "C",
+   "sample": 1,
+   "request_id": "req_011ChNoip9ZZdfmaDo6yRmv9",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 897
+   },
+   "cost_usd": 0.01246
+  },
+  {
+   "family": "D",
+   "sample": 1,
+   "request_id": "req_011ChNojNUF8chWewNdP721K",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 593
+   },
+   "cost_usd": 0.00941
+  },
+  {
+   "family": "E",
+   "sample": 1,
+   "request_id": "req_011ChNojpFnZYNMyRfGDavha",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 362
+   },
+   "cost_usd": 0.007864
+  },
+  {
+   "family": "F",
+   "sample": 1,
+   "request_id": "req_011ChNok3vp4Reo3NDJ6AKLf",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 798
+   },
+   "cost_usd": 0.011376
+  },
+  {
+   "family": "G",
+   "sample": 1,
+   "request_id": "req_011ChNokjruHgCW7bjeWuLKR",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 581
+   },
+   "cost_usd": 0.009272
+  },
+  {
+   "family": "H",
+   "sample": 1,
+   "request_id": "req_011ChNom7Y8gLQNkuEfcKLwc",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 665
+   },
+   "cost_usd": 0.010274
+  },
+  {
+   "family": "I",
+   "sample": 1,
+   "request_id": "req_011ChNomhK8oaYvPwTiS71V7",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 692
+   },
+   "cost_usd": 0.010374
+  },
+  {
+   "family": "A",
+   "sample": 2,
+   "request_id": "req_011ChNon8YvwYqD6NPD8D1Aa",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 563
+   },
+   "cost_usd": 0.009298
+  },
+  {
+   "family": "B",
+   "sample": 2,
+   "request_id": "req_011ChNoncXRuQXKxSHu7Z6Qp",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 344
+   },
+   "cost_usd": 0.007204
+  },
+  {
+   "family": "C",
+   "sample": 2,
+   "request_id": "req_011ChNonxkc2szJ9UBp8jJw8",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 731
+   },
+   "cost_usd": 0.0108
+  },
+  {
+   "family": "D",
+   "sample": 2,
+   "request_id": "req_011ChNooQ2cvRpxSs5AMxCiK",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 659
+   },
+   "cost_usd": 0.01007
+  },
+  {
+   "family": "E",
+   "sample": 2,
+   "request_id": "req_011ChNoopexoevxsqhQGN9kc",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 584
+   },
+   "cost_usd": 0.010084
+  },
+  {
+   "family": "F",
+   "sample": 2,
+   "request_id": "req_011ChNopDsiKDmbqRfu2Pa1P",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 708
+   },
+   "cost_usd": 0.010476
+  },
+  {
+   "family": "G",
+   "sample": 2,
+   "request_id": "req_011ChNopsargnbTcPp2KpwKw",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 592
+   },
+   "cost_usd": 0.009382
+  },
+  {
+   "family": "H",
+   "sample": 2,
+   "request_id": "req_011ChNoqEgcAqH35yN4P4JNp",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 499
+   },
+   "cost_usd": 0.008614
+  },
+  {
+   "family": "I",
+   "sample": 2,
+   "request_id": "req_011ChNoqg93Yhds6LTbmmJAT",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 502
+   },
+   "cost_usd": 0.008474
+  },
+  {
+   "family": "A",
+   "sample": 3,
+   "request_id": "req_011ChNoqzdHerYWqeSWL7CTG",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 759
+   },
+   "cost_usd": 0.011258
+  },
+  {
+   "family": "B",
+   "sample": 3,
+   "request_id": "req_011ChNordqR1CYSTtbSQL8ko",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 715
+   },
+   "cost_usd": 0.010914
+  },
+  {
+   "family": "C",
+   "sample": 3,
+   "request_id": "req_011ChNosJYLcPyaR34ajKqAe",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 651
+   },
+   "cost_usd": 0.01
+  },
+  {
+   "family": "D",
+   "sample": 3,
+   "request_id": "req_011ChNosiJpcVj7Tj9gkkJPB",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 563
+   },
+   "cost_usd": 0.00911
+  },
+  {
+   "family": "E",
+   "sample": 3,
+   "request_id": "req_011ChNot6EhFhCvncWbqUEZG",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 481
+   },
+   "cost_usd": 0.009054
+  },
+  {
+   "family": "F",
+   "sample": 3,
+   "request_id": "req_011ChNotRTLeBGmSEVJQiLU5",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 863
+   },
+   "cost_usd": 0.012026
+  },
+  {
+   "family": "G",
+   "sample": 3,
+   "request_id": "req_011ChNouBso3VywiroVzBXFi",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 466
+   },
+   "cost_usd": 0.008122
+  },
+  {
+   "family": "H",
+   "sample": 3,
+   "request_id": "req_011ChNouX8gd7iBthau5B6SE",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 644
+   },
+   "cost_usd": 0.010064
+  },
+  {
+   "family": "I",
+   "sample": 3,
+   "request_id": "req_011ChNov5f2gpYmJPpcTxEsQ",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 487
+   },
+   "cost_usd": 0.008324
+  },
+  {
+   "family": "A",
+   "sample": 4,
+   "request_id": "req_011ChNovPv7hzyGi3hiPegUL",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 670
+   },
+   "cost_usd": 0.010368
+  },
+  {
+   "family": "B",
+   "sample": 4,
+   "request_id": "req_011ChNovuw9pRLreZokJCMGS",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 708
+   },
+   "cost_usd": 0.010844
+  },
+  {
+   "family": "C",
+   "sample": 4,
+   "request_id": "req_011ChNowXS67hbuh3G78s2Jm",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 721
+   },
+   "cost_usd": 0.0107
+  },
+  {
+   "family": "D",
+   "sample": 4,
+   "request_id": "req_011ChNowwqHN2fv5XySA8A4n",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 732
+   },
+   "cost_usd": 0.0108
+  },
+  {
+   "family": "E",
+   "sample": 4,
+   "request_id": "req_011ChNoxT5gjov2hSkXWCwYh",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 606
+   },
+   "cost_usd": 0.010304
+  },
+  {
+   "family": "F",
+   "sample": 4,
+   "request_id": "req_011ChNoxtbqbcVnzFaTzPLcp",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 831
+   },
+   "cost_usd": 0.011706
+  },
+  {
+   "family": "G",
+   "sample": 4,
+   "request_id": "req_011ChNoyYH12dT8h3RyhxmrF",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 340
+   },
+   "cost_usd": 0.006862
+  },
+  {
+   "family": "H",
+   "sample": 4,
+   "request_id": "req_011ChNoymkNP62sMyRSkmQgY",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 409
+   },
+   "cost_usd": 0.007714
+  },
+  {
+   "family": "I",
+   "sample": 4,
+   "request_id": "req_011ChNozBkW1Wfehn1nrD3sw",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 718
+   },
+   "cost_usd": 0.010634
+  },
+  {
+   "family": "A",
+   "sample": 5,
+   "request_id": "req_011ChNozgxfR2qjbYRxE6qQH",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 672
+   },
+   "cost_usd": 0.010388
+  },
+  {
+   "family": "B",
+   "sample": 5,
+   "request_id": "req_011ChNp1HtNSb4eeoXDiZx5e",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 647
+   },
+   "cost_usd": 0.010234
+  },
+  {
+   "family": "C",
+   "sample": 5,
+   "request_id": "req_011ChNp1o3JyP1QuYz3mWDLo",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 728
+   },
+   "cost_usd": 0.01077
+  },
+  {
+   "family": "D",
+   "sample": 5,
+   "request_id": "req_011ChNp2GQbgGLFq1LguZMd9",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 523
+   },
+   "cost_usd": 0.00871
+  },
+  {
+   "family": "E",
+   "sample": 5,
+   "request_id": "req_011ChNp2efove5qhMhKH755y",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 390
+   },
+   "cost_usd": 0.008144
+  },
+  {
+   "family": "F",
+   "sample": 5,
+   "request_id": "req_011ChNp2wT6x5WXb9JaZYZpH",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 743
+   },
+   "cost_usd": 0.010826
+  },
+  {
+   "family": "G",
+   "sample": 5,
+   "request_id": "req_011ChNp3a1HW41izvpF27dSm",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 405
+   },
+   "cost_usd": 0.007512
+  },
+  {
+   "family": "H",
+   "sample": 5,
+   "request_id": "req_011ChNp3ry19P3yS3drp7tsY",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 595
+   },
+   "cost_usd": 0.009574
+  },
+  {
+   "family": "I",
+   "sample": 5,
+   "request_id": "req_011ChNp4NBAXWdiQT9wKGqKj",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 633
+   },
+   "cost_usd": 0.009784
+  },
+  {
+   "family": "A",
+   "sample": 6,
+   "request_id": "req_011ChNp4mXcJigtVq2BPzRDB",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 734
+   },
+   "cost_usd": 0.011008
+  },
+  {
+   "family": "B",
+   "sample": 6,
+   "request_id": "req_011ChNp5MS3pJC6qbuXCVE9Z",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 601
+   },
+   "cost_usd": 0.009774
+  },
+  {
+   "family": "C",
+   "sample": 6,
+   "request_id": "req_011ChNp5rZ1sQ4DqsUs1hTmG",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 632
+   },
+   "cost_usd": 0.00981
+  },
+  {
+   "family": "D",
+   "sample": 6,
+   "request_id": "req_011ChNp6HaAGyytuJgjKn5cK",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 597
+   },
+   "cost_usd": 0.00945
+  },
+  {
+   "family": "E",
+   "sample": 6,
+   "request_id": "req_011ChNp6idHjg4MJpQkYCh8w",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 463
+   },
+   "cost_usd": 0.008874
+  },
+  {
+   "family": "F",
+   "sample": 6,
+   "request_id": "req_011ChNp77J4Gq8Evtdnd934n",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 784
+   },
+   "cost_usd": 0.011236
+  },
+  {
+   "family": "G",
+   "sample": 6,
+   "request_id": "req_011ChNp7kNVaaRGGvHBcfC7F",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 505
+   },
+   "cost_usd": 0.008512
+  },
+  {
+   "family": "H",
+   "sample": 6,
+   "request_id": "req_011ChNp84DHhnAdyNAqyNeyZ",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 484
+   },
+   "cost_usd": 0.008464
+  },
+  {
+   "family": "I",
+   "sample": 6,
+   "request_id": "req_011ChNp8Y5bR5in4qN9G26NJ",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 696
+   },
+   "cost_usd": 0.010414
+  },
+  {
+   "family": "A",
+   "sample": 7,
+   "request_id": "req_011ChNp8yfUc7pvKUAs2tShC",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 487
+   },
+   "cost_usd": 0.008538
+  },
+  {
+   "family": "B",
+   "sample": 7,
+   "request_id": "req_011ChNp9QMmrajtLAv3Mdzpw",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 685
+   },
+   "cost_usd": 0.010614
+  },
+  {
+   "family": "C",
+   "sample": 7,
+   "request_id": "req_011ChNp9yPNz8jQGg4gzsr5H",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 748
+   },
+   "cost_usd": 0.01097
+  },
+  {
+   "family": "D",
+   "sample": 7,
+   "request_id": "req_011ChNpARv5C9R1Wow6gQohN",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 735
+   },
+   "cost_usd": 0.01083
+  },
+  {
+   "family": "E",
+   "sample": 7,
+   "request_id": "req_011ChNpAtWxpqfPPwFGNh8Ns",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 549
+   },
+   "cost_usd": 0.009734
+  },
+  {
+   "family": "F",
+   "sample": 7,
+   "request_id": "req_011ChNpBGoAs2RmHKMNUn2Z3",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 745
+   },
+   "cost_usd": 0.010846
+  },
+  {
+   "family": "G",
+   "sample": 7,
+   "request_id": "req_011ChNpBvw6joAX2jTUCQyKP",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 586
+   },
+   "cost_usd": 0.009322
+  },
+  {
+   "family": "H",
+   "sample": 7,
+   "request_id": "req_011ChNpCLrX9g1Gr8ihdBLbS",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 438
+   },
+   "cost_usd": 0.008004
+  },
+  {
+   "family": "I",
+   "sample": 7,
+   "request_id": "req_011ChNpCmv9wLcjjGALhenqH",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 538
+   },
+   "cost_usd": 0.008834
+  },
+  {
+   "family": "A",
+   "sample": 8,
+   "request_id": "req_011ChNpD8PxDQSzvsM8ShCXh",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 595
+   },
+   "cost_usd": 0.009618
+  },
+  {
+   "family": "B",
+   "sample": 8,
+   "request_id": "req_011ChNpDeSUCWZQTPhi5TDre",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 639
+   },
+   "cost_usd": 0.010154
+  },
+  {
+   "family": "C",
+   "sample": 8,
+   "request_id": "req_011ChNpECnQ7HM3ZsnumCSiU",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 694
+   },
+   "cost_usd": 0.01043
+  },
+  {
+   "family": "D",
+   "sample": 8,
+   "request_id": "req_011ChNpEdqHqeqniXzoqTxFk",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 576
+   },
+   "cost_usd": 0.00924
+  },
+  {
+   "family": "E",
+   "sample": 8,
+   "request_id": "req_011ChNpF28yKvG2NGhK5DdP8",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 654
+   },
+   "cost_usd": 0.010784
+  },
+  {
+   "family": "F",
+   "sample": 8,
+   "request_id": "req_011ChNpFSXuzoreJXm1ghJXj",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 672
+   },
+   "cost_usd": 0.010116
+  },
+  {
+   "family": "G",
+   "sample": 8,
+   "request_id": "req_011ChNpG2ovWr6D9NLX3mTtj",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 773
+   },
+   "cost_usd": 0.011192
+  },
+  {
+   "family": "H",
+   "sample": 8,
+   "request_id": "req_011ChNpGWs8p9mE1aBWhwKwU",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 619
+   },
+   "cost_usd": 0.009814
+  },
+  {
+   "family": "I",
+   "sample": 8,
+   "request_id": "req_011ChNpH6TUYpMKTyAyVc4j1",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 553
+   },
+   "cost_usd": 0.008984
+  },
+  {
+   "family": "A",
+   "sample": 9,
+   "request_id": "req_011ChNpHUCS3p1RPHmEXtB8q",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 835
+   },
+   "cost_usd": 0.012018
+  },
+  {
+   "family": "B",
+   "sample": 9,
+   "request_id": "req_011ChNpJ7uKcbpfd3zwwqJGt",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 502
+   },
+   "cost_usd": 0.008784
+  },
+  {
+   "family": "C",
+   "sample": 9,
+   "request_id": "req_011ChNpJWhGhRdXgnFKRkEcq",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 593
+   },
+   "cost_usd": 0.00942
+  },
+  {
+   "family": "D",
+   "sample": 9,
+   "request_id": "req_011ChNpJuagMLjgnR6HoDzGd",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 521
+   },
+   "cost_usd": 0.00869
+  },
+  {
+   "family": "E",
+   "sample": 9,
+   "request_id": "req_011ChNpKHBhWeLPVpyimYstC",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 504
+   },
+   "cost_usd": 0.009284
+  },
+  {
+   "family": "F",
+   "sample": 9,
+   "request_id": "req_011ChNpKdFSactFuiajKaACs",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 784
+   },
+   "cost_usd": 0.011236
+  },
+  {
+   "family": "G",
+   "sample": 9,
+   "request_id": "req_011ChNpLGQMKjGVQMg8cY8Dp",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 641
+   },
+   "cost_usd": 0.009872
+  },
+  {
+   "family": "H",
+   "sample": 9,
+   "request_id": "req_011ChNpLgM1TzifX9bEtRkFA",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 446
+   },
+   "cost_usd": 0.008084
+  },
+  {
+   "family": "I",
+   "sample": 9,
+   "request_id": "req_011ChNpM9AoJ85CzRwXKSDnr",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 740
+   },
+   "cost_usd": 0.010854
+  },
+  {
+   "family": "A",
+   "sample": 10,
+   "request_id": "req_011ChNpMdW9AKEHXHnV6Wmec",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 571
+   },
+   "cost_usd": 0.009378
+  },
+  {
+   "family": "B",
+   "sample": 10,
+   "request_id": "req_011ChNpNBB8Y9ZVfbG9QxdsF",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 738
+   },
+   "cost_usd": 0.011144
+  },
+  {
+   "family": "C",
+   "sample": 10,
+   "request_id": "req_011ChNpNjUabbNvaXi2LpZ7i",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 834
+   },
+   "cost_usd": 0.01183
+  },
+  {
+   "family": "D",
+   "sample": 10,
+   "request_id": "req_011ChNpPDChSSLNersaepvDB",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 521
+   },
+   "cost_usd": 0.00869
+  },
+  {
+   "family": "E",
+   "sample": 10,
+   "request_id": "req_011ChNpPcAaHrSLEejE8hEKa",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 437
+   },
+   "cost_usd": 0.008614
+  },
+  {
+   "family": "F",
+   "sample": 10,
+   "request_id": "req_011ChNpPvCXaTMcMfqnx9Sr7",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 783
+   },
+   "cost_usd": 0.011226
+  },
+  {
+   "family": "G",
+   "sample": 10,
+   "request_id": "req_011ChNpQXLdtvajxWQwjavpy",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 510
+   },
+   "cost_usd": 0.008562
+  },
+  {
+   "family": "H",
+   "sample": 10,
+   "request_id": "req_011ChNpQsUMQSDVuteVdX4SG",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 608
+   },
+   "cost_usd": 0.009704
+  },
+  {
+   "family": "I",
+   "sample": 10,
+   "request_id": "req_011ChNpRSJoFKz5U7uEn4ZSE",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 605
+   },
+   "cost_usd": 0.009504
+  },
+  {
+   "family": "A",
+   "sample": 11,
+   "request_id": "req_011ChNpRr91acDLg3fR65ttc",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1834,
+    "output_tokens": 494
+   },
+   "cost_usd": 0.008608
+  },
+  {
+   "family": "B",
+   "sample": 11,
+   "request_id": "req_011ChNpSHQY9Sde6vajvvEqV",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 519
+   },
+   "cost_usd": 0.008954
+  },
+  {
+   "family": "C",
+   "sample": 11,
+   "request_id": "req_011ChNpSjCL8aDLPwDFmYbUr",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1745,
+    "output_tokens": 667
+   },
+   "cost_usd": 0.01016
+  },
+  {
+   "family": "D",
+   "sample": 11,
+   "request_id": "req_011ChNpT8dyDYGwuJF11TbUp",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 858
+   },
+   "cost_usd": 0.01206
+  },
+  {
+   "family": "E",
+   "sample": 11,
+   "request_id": "req_011ChNpTgm1EAyRksJST1zVM",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 2122,
+    "output_tokens": 538
+   },
+   "cost_usd": 0.009624
+  },
+  {
+   "family": "F",
+   "sample": 11,
+   "request_id": "req_011ChNpU3Xv811Wed996DQT8",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1698,
+    "output_tokens": 673
+   },
+   "cost_usd": 0.010126
+  },
+  {
+   "family": "G",
+   "sample": 11,
+   "request_id": "req_011ChNpUbbEjAdoZWUNVqh6F",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1731,
+    "output_tokens": 638
+   },
+   "cost_usd": 0.009842
+  },
+  {
+   "family": "H",
+   "sample": 11,
+   "request_id": "req_011ChNpV22fbLmZeynW3cBY5",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1812,
+    "output_tokens": 550
+   },
+   "cost_usd": 0.009124
+  },
+  {
+   "family": "I",
+   "sample": 11,
+   "request_id": "req_011ChNpVYN3hUsBz8HxwaHZG",
+   "model": "claude-sonnet-5-5",
+   "usage": {
+    "input_tokens": 1727,
+    "output_tokens": 655
+   },
+   "cost_usd": 0.010004
+  }
+ ]
+}

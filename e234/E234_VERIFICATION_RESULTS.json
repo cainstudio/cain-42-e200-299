@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e234.verification.v1",
+ "generated_at": "2026-11-24T21:34:33Z",
+ "returncode": 0,
+ "output": "{\"checks\": 37, \"passed\": 37, \"ok\": true, \"verification\": \"E234 record; governed runner and negative transfer\"}",
+ "passed": true
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.e231.transfer.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "H1": {
+  "claim": "context-aware method beats raw random memory",
+  "verdict": "SUPPORTED",
+  "contrast": {
+   "child_only": 5,
+   "parent_only": 0,
+   "n": 5,
+   "p_one_sided": 0.03125
+  },
+  "holm": 0.03125
+ },
+ "H2": {
+  "claim": "method beats scratch on the integer target",
+  "verdict": "SUPPORTED",
+  "contrast": {
+   "child_only": 22,
+   "parent_only": 0,
+   "n": 22,
+   "p_one_sided": 2.384185791015625e-07
+  },
+  "holm": 4.76837158203125e-07
+ },
+ "H11": {
+  "claim": "no negative transfer vs scratch",
+  "verdict": "SUPPORTED",
+  "contrast": {
+   "child_only": 22,
+   "parent_only": 0,
+   "n": 22,
+   "p_one_sided": 2.384185791015625e-07
+  }
+ },
+ "exploratory_compute": {
+  "claim": "method vs primitive depth-4 with 2x budget",
+  "verdict": "SUPPORTED",
+  "contrast": {
+   "child_only": 22,
+   "parent_only": 0,
+   "n": 22,
+   "p_one_sided": 2.384185791015625e-07
+  }
+ },
+ "holm": {
+  "H2": 4.76837158203125e-07,
+  "H1": 0.03125
+ },
+ "interpretation": "the procedure generalised; the knowledge did not. Candidate budget and library-entry depth are matched; primitive depth is not (macros compose up to 6 primitives)."
+}

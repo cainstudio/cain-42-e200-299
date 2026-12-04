@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e233.verification.v1",
+ "generated_at": "2026-11-24T21:04:00Z",
+ "returncode": 0,
+ "output": "{\"checks\": 24, \"passed\": 24, \"ok\": true, \"verification\": \"E233 forensic audit; no new capability claim\"}",
+ "passed": true
+}

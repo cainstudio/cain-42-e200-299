@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e291.verification.v1\", \"evolution\": \"E291\", \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\", \"checks\": 16, \"passed\": 16, \"failed\": [], \"verdict\": \"PARTIAL\", \"false_accepts\": {\"protocol\": 0, \"independent\": 0}, \"headline\": {\"rho0\": 22, \"rho50\": 3, \"rho100\": 0, \"rho0_fp\": 0, \"rho50_fp\": 0, \"rho100_fp\": 0, \"rho0_rep\": 23, \"rho100_rep\": 1}}",
+ "passed": true
+}

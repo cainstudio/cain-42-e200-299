@@ -1,0 +1,31 @@
+{
+ "cases": 6,
+ "rejected": 6,
+ "all_rejected": true,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "result value",
+   "rejected": true
+  },
+  {
+   "mutation": "hypothesis",
+   "rejected": true
+  },
+  {
+   "mutation": "chain payload",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest",
+   "rejected": true
+  }
+ ]
+}

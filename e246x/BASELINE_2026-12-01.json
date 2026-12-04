@@ -1,0 +1,523 @@
+{
+ "available_models_tools": {
+  "local": [
+   "python3",
+   "numpy",
+   "scipy (partial)",
+   "cryptography",
+   "bubblewrap"
+  ],
+  "paid_api": "none used for the named studies; no budget allocated in this session"
+ },
+ "canonical_registry": {
+  "note": "the OMEGA publication seal index is the canonical publication registry; every entry re-verified at sealing time",
+  "omega_seal_entries": 628
+ },
+ "compute_and_api": {
+  "host": "one CPU host",
+  "model_calls_in_named_studies": 0,
+  "note": "all named studies are deterministic local compute; no model-backed arm ran",
+  "paid_api_usd": 0.0
+ },
+ "current_capability_measurements": {
+  "e246x": {
+   "held_means": {
+    "salt1": {
+     "A_FROZEN": 0.23444,
+     "B_RANDOM": 0.384651,
+     "C_EXHAUSTIVE": 0.326799,
+     "D_GUIDED": 0.350347,
+     "E_RECURSIVE": 0.35472
+    },
+    "salt2": {
+     "A_FROZEN": 0.275579,
+     "B_RANDOM": 0.406552,
+     "C_EXHAUSTIVE": 0.353277,
+     "D_GUIDED": 0.364982,
+     "E_RECURSIVE": 0.372915
+    }
+   },
+   "hypotheses_supported": 3,
+   "hypotheses_total": 7,
+   "primary": {
+    "salt1": {
+     "E-A": {
+      "mde80": 0.011591,
+      "mean": 0.12028,
+      "outcome": "CONFIRMED"
+     },
+     "E-B": {
+      "mde80": 0.01402,
+      "mean": -0.029931,
+      "outcome": "NEGATIVE"
+     },
+     "E-C": {
+      "mde80": 0.011591,
+      "mean": 0.027921,
+      "outcome": "INFORMATIVE_NULL"
+     },
+     "E-C_shifted": {
+      "mde80": 0.00648,
+      "mean": -0.016881,
+      "outcome": "NEGATIVE"
+     },
+     "E-D": {
+      "mde80": 0.019123,
+      "mean": 0.004373,
+      "outcome": "INFORMATIVE_NULL"
+     }
+    },
+    "salt2": {
+     "E-A": {
+      "mde80": 0.013008,
+      "mean": 0.097336,
+      "outcome": "CONFIRMED"
+     },
+     "E-B": {
+      "mde80": 0.015447,
+      "mean": -0.033637,
+      "outcome": "NEGATIVE"
+     },
+     "E-C": {
+      "mde80": 0.013008,
+      "mean": 0.019638,
+      "outcome": "INFORMATIVE_NULL"
+     },
+     "E-C_shifted": {
+      "mde80": 0.006463,
+      "mean": -0.014855,
+      "outcome": "NEGATIVE"
+     },
+     "E-D": {
+      "mde80": 0.015803,
+      "mean": 0.007932,
+      "outcome": "INFORMATIVE_NULL"
+     }
+    }
+   },
+   "verdict": "LEVEL_E_NOT_SUPPORTED"
+  },
+  "level_e": "NOT ESTABLISHED (no preregistered multi-generation campaign has shown the improved process produces better subsequent improvements under compute-matched controls)",
+  "rsi_rungs": {
+   "note": "representation rungs are supported as coverage/abstraction results, not as compounding",
+   "tested": [
+    6,
+    9,
+    12,
+    100
+   ]
+  }
+ },
+ "date": "2026-12-01",
+ "discovery_process_measurements": {
+  "e246x_random_search_E_minus_B": {
+   "salt1": -0.029931,
+   "salt2": -0.033637
+  },
+  "e246x_recursion_gate_E_minus_D": {
+   "salt1": 0.004373,
+   "salt2": 0.007932
+  },
+  "note": "at an equal 72-sweep budget, uniform random map search beat the recursive Thompson proposal on both salts"
+ },
+ "generated_at": "2026-12-01T10:55:09Z",
+ "known_bottlenecks": [
+  "Underpower: paired effect sizes are frequently smaller than MDE at the planned n (LVE-8 MDE 3.16 of 8; RSD-1 found 80% of the line's contrasts underpowered at a 5-point SESOI).",
+  "Compute confound: a stronger compute-matched search matches or beats the 'improved process' (LVE-7 C +4.48; E246 prior compute192; E246-X random B beats recursive E by 0.030/0.034).",
+  "Saturation: several substrates admit near-ceiling performance for many methods (the first E246-X substrate saturated and was discarded before freeze).",
+  "Operator-supplied structure: the rule/method grammar, task families and features are declared; the organism discovers a mapping or selection, not a new representation or operator class, in most of the line.",
+  "Selection/winner's curse: choosing the best of many noisy candidates inflates the reported effect (E423-R, SIA line).",
+  "Independence: 'lineages' are processes on one host; provenance-root independence and external reproduction are not established.",
+  "No external reviewer: 0 external attestations across the RSI reviewer kits."
+ ],
+ "known_failed_hypotheses": [
+  "LVE-7: a feedback rule improves held-out capability (NOT SUPPORTED; compute search +4.48).",
+  "LVE-8: repeated grammar rewriting beats frozen (NOT SUPPORTED; underpowered).",
+  "LEV-E2: six-generation compounding (11/12 but no advantage).",
+  "LEVEL-E3/E4: an improved research process produces better subsequent improvements (NOT SUPPORTED).",
+  "E246 prior: G3 beats predecessor/compute-matched (NOT SUPPORTED).",
+  "E246-X: recursion adds over equally funded random search (NOT SUPPORTED; random is better).",
+  "XLT-1: joint-search macro transfers across lineages (NOT SUPPORTED; apparent headroom not transferable).",
+  "BLIND-GRAMMAR-1: learned discovery policy transfers (NOT SUPPORTED; design flaws published)."
+ ],
+ "limitations": [
+  "constructed microcosms, not customer workloads",
+  "two salts on one host unless stated",
+  "no external review and no independent reproduction",
+  "historical verdicts are preserved even when later work supersedes them"
+ ],
+ "named_studies": [
+  {
+   "bundle": "level-e1-improver-fixed-point-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/level-e1-improver-fixed-point-2026-12-01/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "LEVEL-E-1",
+   "merkle_root": "131c097af87e9e322eebfc0f62bd2af4b86085cf40794f45c653c6c17441913e",
+   "model_calls": 0,
+   "note": "fixed-point improver; Level E not proven",
+   "report": "artifacts/leve1/LEVE1_RUN_REPORT.json",
+   "seal": "OMEGA-000001444",
+   "seal_verdict": "ALLOWED",
+   "verdict": "LEVEL_E_NOT_PROVEN"
+  },
+  {
+   "bundle": "leve2-six-generations-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/",
+   "hypotheses_supported": 11,
+   "hypotheses_total": 12,
+   "id": "LEV-E2",
+   "merkle_root": "b757c0858b7bd54b9f728fdb53f04f087be8f20d808ae980eca828b2264905c0",
+   "model_calls": 0,
+   "note": "six generations; 11/12 but no compounding advantage",
+   "report": "artifacts/leve2/LEVE2_RUN_REPORT.json",
+   "seal": "OMEGA-000001508",
+   "seal_verdict": "ALLOWED",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "bundle": "lve7-nonfixed-level-e-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/lve7-nonfixed-level-e-2026-12-01/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "LVE-7",
+   "merkle_root": "c2d7cb65d005f7b13825301c29f5d676969c95776f0777b3216f6ecf0de5058a",
+   "model_calls": 0,
+   "note": "non-fixed, non-ceilinged; rule did NOT help; compute search +4.48",
+   "report": "artifacts/lve7/LVE7_RUN_REPORT.json",
+   "seal": "OMEGA-000001507",
+   "seal_verdict": "ALLOWED",
+   "verdict": "PARTIAL"
+  },
+  {
+   "bundle": "lve8-grammar-level-e-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/lve8-grammar-level-e-2026-12-01/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "LVE-8",
+   "merkle_root": "3885a3daf6e12985b081be889f954f3cf1d6579497d7fb9f6a160edb64e10c1f",
+   "model_calls": 0,
+   "note": "grammar rewriting; underpowered (MDE 3.16 of 8)",
+   "report": "artifacts/lve8/LVE8_RUN_REPORT.json",
+   "seal": "OMEGA-000001511",
+   "seal_verdict": "ALLOWED",
+   "verdict": "PARTIAL"
+  },
+  {
+   "bundle": "level-e3-meta-improvement-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/level-e3-meta-improvement-2026-12-01/",
+   "hypotheses_supported": 2,
+   "hypotheses_total": 6,
+   "id": "LEVEL-E3",
+   "merkle_root": "335a2beefdd79610263f30f0f1e47a2d5cc373b1c3fa932449ee5f9e394c3505",
+   "model_calls": 0,
+   "note": "pilot report; sealed verdict NOT_SUPPORTED per seal 1487",
+   "report": "artifacts/level_e3/LEVEL_E3_PILOT_REPORT.json",
+   "seal": "OMEGA-000001487",
+   "seal_verdict": "ALLOWED",
+   "verdict": "LEVEL_E_NOT_SUPPORTED"
+  },
+  {
+   "bundle": "level-e4-heterogeneous-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/level-e4-heterogeneous-2026-12-01/",
+   "hypotheses_supported": 3,
+   "hypotheses_total": 6,
+   "id": "LEVEL-E4",
+   "merkle_root": "8ba005e90ecbd8e6e0c962c679ede653c60f015b8272fe113deb60435bb7d39c",
+   "model_calls": 0,
+   "note": "heterogeneous product space; NOT_SUPPORTED",
+   "report": "artifacts/level_e4/LEVEL_E4_EXPLORATORY.json",
+   "seal": "OMEGA-000001496",
+   "seal_verdict": "ALLOWED",
+   "verdict": "LEVEL_E_NOT_SUPPORTED"
+  },
+  {
+   "bundle": "e246-recursive-policy-2026-11-25",
+   "bundle_url": "https://clawx.click/evidence/e246-recursive-policy-2026-11-25/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "E246 (prior)",
+   "merkle_root": "d85875edebb1f34026fc9c375a43288a7a66a5f93c7df0324d4c736971554443",
+   "model_calls": 0,
+   "note": "three-generation research-policy evolution; did not beat predecessor or compute-matched search",
+   "report": "artifacts/e246/E246_RUN_REPORT.json",
+   "seal": "OMEGA-000000187",
+   "seal_verdict": "ALLOWED",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "bundle": "e246x-meta-method-transfer-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/",
+   "hypotheses_supported": 3,
+   "hypotheses_total": 7,
+   "id": "E246-X",
+   "merkle_root": "c3d37231adea868a934199fa74207a713c313272de312c9c62f44f980c4063ad",
+   "model_calls": 0,
+   "note": "this session: map transfers, recursion does not add; random search beats recursive proposal",
+   "report": "artifacts/e246x/E246X_RUN_REPORT.json",
+   "seal": "OMEGA-000001522",
+   "seal_verdict": "ALLOWED",
+   "verdict": "LEVEL_E_NOT_SUPPORTED"
+  },
+  {
+   "bundle": "e513-blind-grammar-transfer-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/",
+   "hypotheses_supported": 2,
+   "hypotheses_total": 5,
+   "id": "BLIND-GRAMMAR-1",
+   "merkle_root": "5a849dd432087cd82503ed66bd54100dbb55d882cccbdd909f3926fb6355e5a3",
+   "model_calls": 0,
+   "note": "learned discovery policy transfer; NOT_SUPPORTED 2/5; design flaws published",
+   "report": "artifacts/blind_grammar/BLIND_GRAMMAR_RUN_REPORT.json",
+   "seal": "OMEGA-000001512",
+   "seal_verdict": "ALLOWED",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "bundle": "mal-mechanism-library-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/",
+   "hypotheses_supported": 11,
+   "hypotheses_total": 11,
+   "id": "MAL-1",
+   "merkle_root": "d265026b2252b11a1e7c6e24e01de5efde8bfc60c13393920e5701ea93622e0e",
+   "model_calls": 0,
+   "note": "mechanism library raises functional depth",
+   "report": "artifacts/mal/MAL_RUN_REPORT.json",
+   "seal": "OMEGA-000001345",
+   "seal_verdict": "ALLOWED",
+   "verdict": "MECHANISM_LIBRARY_RAISES_FUNCTIONAL_DEPTH"
+  },
+  {
+   "bundle": "clt-cross-lineage-transfer-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/clt-cross-lineage-transfer-2026-11-30/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "CLT-1",
+   "merkle_root": "bf01e5906d48dd292336cf4bf32ad40949dfc64fe36760590150bf13bb12beba",
+   "model_calls": 0,
+   "note": "cross-lineage transfer PARTIAL",
+   "report": "artifacts/clt/CLT_RUN_REPORT.json",
+   "seal": "OMEGA-000001342",
+   "seal_verdict": "ALLOWED",
+   "verdict": "CROSS_LINEAGE_TRANSFER_PARTIAL"
+  },
+  {
+   "bundle": "sml-superorganism-loop-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/sml-superorganism-loop-2026-11-30/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "SML-1",
+   "merkle_root": "1a7562551390054b303ceababe9b1d875051dd02bfb37c036a43fa5460ca526b",
+   "model_calls": 0,
+   "note": "superorganism mission loop supported on constructed tasks",
+   "report": "artifacts/sml/SML_RUN_REPORT.json",
+   "seal": "OMEGA-000001339",
+   "seal_verdict": "ALLOWED",
+   "verdict": "SUPERORGANISM_LOOP_SUPPORTED"
+  },
+  {
+   "bundle": "rsi-depth-100-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/rsi-depth-100-2026-12-01/",
+   "hypotheses_supported": 6,
+   "hypotheses_total": 6,
+   "id": "DEPTH-100",
+   "merkle_root": "c0237d4b0e7a293a8cc37665f2d32b0ffa1569ec48b6e17a2211fe78434639c1",
+   "model_calls": 0,
+   "note": "100-level coverage linear; no compounding",
+   "report": "artifacts/rsi-depth100/DEPTH100_RUN_REPORT.json",
+   "seal": "OMEGA-000001336",
+   "seal_verdict": "ALLOWED",
+   "verdict": "DEPTH_100_COVERAGE_LINEAR"
+  },
+  {
+   "bundle": "rsi-k3-exhaustive-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/rsi-k3-exhaustive-2026-12-01/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "K3-EXHAUSTIVE",
+   "merkle_root": "6077c588a43ccaedec17ca917af0db1458eda66c281d73c224ca07ca23581ecb",
+   "model_calls": 0,
+   "note": "identifiability limit: not established",
+   "report": "artifacts/k3x/K3X_REPORT.json",
+   "seal": "OMEGA-000001343",
+   "seal_verdict": "ALLOWED",
+   "verdict": "K3_EXHAUSTIVE_NOT_ESTABLISHED"
+  },
+  {
+   "bundle": "rsi-k3-oracle-budget-2026-12-01",
+   "bundle_url": "https://clawx.click/evidence/rsi-k3-oracle-budget-2026-12-01/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "K3-ORACLE-BUDGET",
+   "merkle_root": "c03409bc226473055ca0e1225b937fd98ff6fb25472167431b03b8f93d6a4183",
+   "model_calls": 0,
+   "note": "target learnable with oracle budget",
+   "report": "artifacts/k3o/K3O_REPORT.json",
+   "seal": "OMEGA-000001349",
+   "seal_verdict": "ALLOWED",
+   "verdict": "K3_TARGET_LEARNABLE"
+  },
+  {
+   "bundle": "rsi-rungs-sixth-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/rsi-rungs-sixth-2026-11-30/",
+   "hypotheses_supported": 7,
+   "hypotheses_total": 7,
+   "id": "RSI-SIXTH",
+   "merkle_root": "15471f6ba502d98e7abfcf82072c0520b525f1708ed3e95d02664de96a2420ca",
+   "model_calls": 0,
+   "note": "representation rung 6",
+   "report": "artifacts/rsi-sixth/RSI_SIXTH_RUN_REPORT.json",
+   "seal": "OMEGA-000001318",
+   "seal_verdict": "ALLOWED",
+   "verdict": "RSI_SIXTH_RUNG_SUPPORTED"
+  },
+  {
+   "bundle": "rsi-ninth-rung-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/rsi-ninth-rung-2026-11-30/",
+   "hypotheses_supported": 7,
+   "hypotheses_total": 7,
+   "id": "RSI-NINTH",
+   "merkle_root": "23e9d3dbf8f19eccaf57b40877b8f1e522f500bf28ce036c21a1f21fec0c4e5a",
+   "model_calls": 0,
+   "note": "representation rung 9",
+   "report": "artifacts/rsi-ninth/RSI_NINTH_RUN_REPORT.json",
+   "seal": "OMEGA-000001320",
+   "seal_verdict": "ALLOWED",
+   "verdict": "RSI_NINTH_RUNG_SUPPORTED"
+  },
+  {
+   "bundle": "rsi-twelfth-rung-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/rsi-twelfth-rung-2026-11-30/",
+   "hypotheses_supported": 7,
+   "hypotheses_total": 7,
+   "id": "RSI-TWELFTH",
+   "merkle_root": "e3ee16eae0491f1ee23ccae1379ad935d1b49e2a40ab784c0c4a9179088f3a9e",
+   "model_calls": 0,
+   "note": "representation rung 12",
+   "report": "artifacts/rsi-twelfth/RSI_TWELFTH_RUN_REPORT.json",
+   "seal": "OMEGA-000001322",
+   "seal_verdict": "ALLOWED",
+   "verdict": "RSI_TWELFTH_RUNG_SUPPORTED"
+  },
+  {
+   "bundle": "rsi-alphabet-expansion-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/",
+   "hypotheses_supported": 7,
+   "hypotheses_total": 7,
+   "id": "RSI-ALPHABET",
+   "merkle_root": "7021d0c29477075eb4de3b34eb1cd46fd87f0d714c86d40ec38097fb10393916\\n",
+   "model_calls": 0,
+   "note": "tool/representation alphabet expansion",
+   "report": "artifacts/rsi-alphabet/RSI_ALPHABET_RUN_REPORT.json",
+   "seal": "OMEGA-000001315",
+   "seal_verdict": "ALLOWED",
+   "verdict": "RSI_ALPHABET_EXPANSION_SUPPORTED"
+  },
+  {
+   "bundle": "rsi-ascent-fifth-rung-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/",
+   "hypotheses_supported": 7,
+   "hypotheses_total": 7,
+   "id": "RSI-ASCENT",
+   "merkle_root": "f255bc2fd34477721697e583419d2ab2a93fe282c4babadaf6c08207a56aec25",
+   "model_calls": 0,
+   "note": "governed cross-campaign policy memory (fifth rung)",
+   "report": "artifacts/rsi-ascent/RSI_ASCENT_RUN_REPORT.json",
+   "seal": "OMEGA-000001313",
+   "seal_verdict": "ALLOWED",
+   "verdict": "RSI_FIFTH_RUNG_SUPPORTED"
+  },
+  {
+   "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "OEL-1",
+   "merkle_root": "ffb7d4c0d05c249c903c194a31e643fad6bb734040955c601a7dcc341c20dd31",
+   "model_calls": 0,
+   "note": "open-ended lineage; verified exchange",
+   "report": "artifacts/oel/OEL_RUN_REPORT.json",
+   "seal": "OMEGA-000001007",
+   "seal_verdict": "ALLOWED",
+   "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED"
+  },
+  {
+   "bundle": "e482-oel-fresh-salt-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "OEL-1R",
+   "merkle_root": "28b3fef145e461b8cfe719bebce6cba1ddccbaa748ef1178762d49be98abe674",
+   "model_calls": 0,
+   "note": "fresh-salt replication of OEL-1",
+   "report": "artifacts/oel2/OEL2_RUN_REPORT.json",
+   "seal": "OMEGA-000001014",
+   "seal_verdict": "ALLOWED",
+   "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED"
+  },
+  {
+   "bundle": "e483-oel-invented-macro-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "OEL-2",
+   "merkle_root": "40950ecf1f17749b139b4944bf686fe9d7802bd925e15cf93fa70e24b5243c5a",
+   "model_calls": 0,
+   "note": "invented macro; NOT_SUPPORTED",
+   "report": "artifacts/oel3/OEL3_RUN_REPORT.json",
+   "seal": "OMEGA-000001019",
+   "seal_verdict": "ALLOWED",
+   "verdict": "INVENTED_MACRO_NOT_SUPPORTED"
+  },
+  {
+   "bundle": "e484-oel-joint-identification-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/",
+   "hypotheses_supported": null,
+   "hypotheses_total": null,
+   "id": "OEL-3",
+   "merkle_root": "0bf50ce98ba2cc406fb6b62881960e7e0286666639643603448d2cacff0c3148",
+   "model_calls": 0,
+   "note": "joint identification; PARTIAL",
+   "report": "artifacts/oel4/OEL4_RUN_REPORT.json",
+   "seal": "OMEGA-000001023",
+   "seal_verdict": "ALLOWED",
+   "verdict": "JOINT_IDENTIFICATION_PARTIAL"
+  },
+  {
+   "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+   "bundle_url": "https://clawx.click/evidence/xlt-cross-lineage-transfer-2026-11-30/",
+   "hypotheses_supported": 15,
+   "hypotheses_total": 18,
+   "id": "XLT-1",
+   "merkle_root": "4964448c3eaa3d68e222eff5b1b793a4eae078d70eb17819601e66e6610323b4",
+   "model_calls": 0,
+   "note": "cross-lineage transfer of joint-search macro; NOT_SUPPORTED",
+   "report": "artifacts/xlt/XLT1_RUN_REPORT.json",
+   "seal": "OMEGA-000001031",
+   "seal_verdict": "ALLOWED",
+   "verdict": "NOT_SUPPORTED"
+  }
+ ],
+ "public_claims": "every claim id in rsi-claims.json resolves to a sealed bundle; statuses are not upgraded by seal presence alone",
+ "recursion_generation_measurements": {
+  "compounding_established": false,
+  "generations_run": {
+   "E246 prior": 3,
+   "E246-X": 6,
+   "LEV-E2": 6,
+   "LVE-7": 6,
+   "LVE-8": 6
+  },
+  "note": "six generations have been executed repeatedly; none established that the improved process discovers better subsequent improvements"
+ },
+ "reproduction_status": {
+  "external_scientific_review": 0,
+  "independent_organization": 0,
+  "independent_researcher": 0,
+  "internal_verification": "each named bundle ships a standalone verifier that re-runs from a clean copy",
+  "same_team_clean_copy": "verified for the reviewer kits",
+  "separate_process": "some studies (E246-X: 480 single-use JIT actions; others) use separate processes"
+ },
+ "schema": "cain42.rsi.baseline.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

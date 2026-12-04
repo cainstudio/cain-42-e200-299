@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.e231.lineage.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "parent_evolution": "E205",
+ "source_method": "E202/E205 development-only macro-library design",
+ "base_commit": "80cccd233128a4bbc82b95238eb48a0c1b933342",
+ "prereg_engine_sha256": "f6dee1d42bbb2db9dc9eb9d0289e2b9342a5ad6d1bca2df5e645b1350a6b14f1",
+ "executed_engine_sha256": "84f517ae73fd8e3c9564e204c0b3a675142d44c6a1acf23acb6fbd2489d38533",
+ "deviation": "DEVIATION-1",
+ "public_bundle_contains_engine_source": false
+}

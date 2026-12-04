@@ -1,0 +1,1 @@
+["(sub eig0 (mul 100 count))","(sub (add eig0 (mul 2 eig)) (mul 100 count))","eig","(div eig cost)","(div dv cost)","ohent","(neg cost)","rnd"]

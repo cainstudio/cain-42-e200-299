@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e283.verify.v1\", \"checks\": 156, \"passed\": 156, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}",
+ "passed": true
+}

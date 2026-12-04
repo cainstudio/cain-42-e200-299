@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e297.verify.v1\", \"checks\": 16, \"passed\": 16, \"failed\": [], \"counts\": {\"claims_checked\": 60, \"status_defects\": 16, \"missing_seals\": 2, \"missing_evidence_pages\": 0, \"total_defects\": 18}, \"external_review\": \"NOT_OBTAINED\"}",
+ "passed": true
+}

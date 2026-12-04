@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.e231.domains.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "source": {
+  "name": "E205 constructed string families",
+  "kind": "method source (procedure only; no learned content transferred)"
+ },
+ "target": {
+  "name": "E186 integer-tuple hierarchy",
+  "primitives": 12,
+  "vector_length": 5,
+  "modulus": 101,
+  "levels": 5,
+  "concepts_per_level": 6,
+  "domains": 3,
+  "dev_per_domain": 30,
+  "sealed_per_domain": 30,
+  "examples_per_task": 3,
+  "heldout_inputs_per_task": 7
+ },
+ "salt_commitments": {
+  "d0": "2f41a7e2c66141ed14e1dc46c1081342c342c69a2abefcaad9b5fbc520fc1bd6",
+  "d1": "130fe6d57fdb22918f8af3bd0639509a95a309cf7f9d7fcecce19dbd467ec0f0",
+  "d2": "1a42ae1c2ea45c9a2b0029c5269140c8a88fefc9465d596cee46ab8904c7c28d"
+ },
+ "salt_master_commitment": "34322f3f61bfa7ac289bbf894ab30dd5ef1194220544af4d0e4e2efdc4bf59f9"
+}

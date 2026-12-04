@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e232.verification.v1",
+ "generated_at": "2026-11-24T20:59:33Z",
+ "returncode": 0,
+ "output": "{\"checks\": 563, \"passed\": 563, \"ok\": true, \"verification\": \"E232 record; engine source withheld; tasks and programs re-checked\"}",
+ "passed": true
+}

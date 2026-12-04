@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.e231.security.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "tamper_fixtures": 14,
+ "tamper_rejected": 14,
+ "all_rejected": true,
+ "engine_source_in_public_bundle": false,
+ "secret_files_in_bundle": false,
+ "ip_guard_zero": true,
+ "note": "14 invalid bundles were constructed and every one was rejected by the standalone verifier."
+}

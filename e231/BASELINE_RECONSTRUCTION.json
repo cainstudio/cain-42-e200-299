@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.e231.baseline.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "baselines": [
+  {
+   "id": "E201",
+   "result": "final 14 vs depth-4 24 (depth-4 won)"
+  },
+  {
+   "id": "E202",
+   "result": "final 105 vs depth-4 61 (equal search)"
+  },
+  {
+   "id": "E203",
+   "result": "final 75 vs depth-4 52; H2 not"
+  },
+  {
+   "id": "E205",
+   "result": "final 97 vs depth-4 73; H2 not"
+  },
+  {
+   "id": "E186",
+   "result": "near-transfer only; 6/6 replaced +0.001"
+  }
+ ],
+ "target": "E186 integer-tuple domain (different structure from E205 string)",
+ "source": "E205 string families; method = dev-only macro library, equal search 24,000/4"
+}

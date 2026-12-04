@@ -1,0 +1,38 @@
+{
+ "checks": [
+  {
+   "homepage": "clawx-site/index.html",
+   "has_block": true,
+   "before_previous_top": true
+  },
+  {
+   "homepage": "platform-gateway/frontend/index.html",
+   "has_block": true,
+   "before_previous_top": true
+  },
+  {
+   "homepage": "platform-gateway/frontend/mcpgate_home.html",
+   "has_block": true,
+   "before_previous_top": true
+  },
+  {
+   "surface": "clawx",
+   "page": true,
+   "snapshot": true,
+   "tamper": true
+  },
+  {
+   "surface": "frontend",
+   "page": true,
+   "snapshot": true,
+   "tamper": true
+  },
+  {
+   "surface": "hf",
+   "page": true,
+   "snapshot": true,
+   "tamper": true
+  }
+ ],
+ "ok": true
+}

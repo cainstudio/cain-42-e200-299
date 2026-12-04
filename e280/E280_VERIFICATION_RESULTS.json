@@ -1,0 +1,6 @@
+{
+ "passed": true,
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e280.verify.v1\", \"ok\": true, \"checks\": 21, \"passed\": 21, \"failed\": [], \"arc_dsl_witnesses_reapplied\": 47, \"anthropic_calls_reconciled\": 167, \"merkle_root\": \"fa072752357df7bb2bd311e49832f612e254c562761dfcb52cc669947d6ed478\", \"verdict\": \"E280_FULL_CLADDER_10560_ARC2_1120_AND_LIVE_HUMANEVAL_PARTIAL_CREDIT\"}",
+ "stderr": ""
+}

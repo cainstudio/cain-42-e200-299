@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.e231.authorization.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "authorized_actions": [
+  "local CPU experiment",
+  "read-only repository inspection",
+  "write evidence under artifacts/e231",
+  "publish signed evidence"
+ ],
+ "not_authorized_or_not_performed": [
+  "paid API calls",
+  "cloud compute purchase",
+  "dataset purchase",
+  "production deployment",
+  "billing changes",
+  "secret exposure"
+ ],
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "mcp_gate": {
+  "used_for_experiment": false,
+  "reason": "E231 is a local deterministic read-only compute experiment; it did not execute external tools or production changes. Publication integrity was sealed by OMEGA SEAL."
+ },
+ "omega_seal": "OMEGA-000000158",
+ "omega_verdict": "ALLOWED",
+ "note": "No claim is made that the experiment itself ran through MCPGate."
+}

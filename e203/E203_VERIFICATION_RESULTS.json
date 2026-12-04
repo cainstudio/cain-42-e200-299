@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e203.verification.v1",
+ "generated_at": "2026-11-24T18:51:57Z",
+ "returncode": 0,
+ "output": "{\"checks\": 45, \"passed\": 45, \"ok\": true, \"verification\": \"E203 record; engine source withheld; equal-search\"}",
+ "passed": true
+}

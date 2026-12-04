@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.e231.signature.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "algorithm": "Ed25519",
+ "public_key": "c5e6836d18a94a8171754d17b616fc24d2ab3ef9280781057e10ca6d8be2c6ea",
+ "fingerprint": "c5e6836d18a94a81",
+ "merkle_root": "eafe6f598b13d17f387c660cf776807cd11563837463d1f432c17a778b3741fb",
+ "verified": true,
+ "key_note": "self-generated for E231 (integrity, not third-party identity)"
+}

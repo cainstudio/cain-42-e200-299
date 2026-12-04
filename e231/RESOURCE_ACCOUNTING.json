@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.e231.resources.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "experiment_wall_s": 138.64,
+ "same_code_reproduction_wall_s": 142.32,
+ "model_calls": 0,
+ "tokens": 0,
+ "api_spend_usd": 0.0,
+ "weights_trained": 0,
+ "compute_class": "local CPU, one build host",
+ "budget_candidates_per_task": 24000,
+ "compute_control_candidates_per_task": 48000,
+ "tasks": {
+  "dev": 90,
+  "sealed": 90
+ }
+}

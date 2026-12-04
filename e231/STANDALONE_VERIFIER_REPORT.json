@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.e231.verifier_report.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verifier": "verify_e231_offline.py",
+ "checks": 48,
+ "passed": 48,
+ "ok": true,
+ "record_level": true,
+ "engine_reexecuted_publicly": false,
+ "tamper_count": 14,
+ "tamper_rejected": 14
+}

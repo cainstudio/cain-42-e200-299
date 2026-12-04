@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.e231.generalization.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "TRANSFER_SUPPORTED",
+ "arms": {
+  "context": 59,
+  "raw": 54,
+  "scratch": 37,
+  "compute": 37,
+  "sealed_total": 90
+ },
+ "per_domain": {
+  "d0": {
+   "context": 18,
+   "raw": 18,
+   "scratch": 12,
+   "compute": 12,
+   "sealed": 30,
+   "H1": {
+    "child_only": 0,
+    "parent_only": 0,
+    "n": 0,
+    "p_one_sided": 1.0
+   },
+   "H2": {
+    "child_only": 6,
+    "parent_only": 0,
+    "n": 6,
+    "p_one_sided": 0.015625
+   },
+   "context_vs_compute": {
+    "child_only": 6,
+    "parent_only": 0,
+    "n": 6,
+    "p_one_sided": 0.015625
+   }
+  },
+  "d1": {
+   "context": 23,
+   "raw": 18,
+   "scratch": 13,
+   "compute": 13,
+   "sealed": 30,
+   "H1": {
+    "child_only": 5,
+    "parent_only": 0,
+    "n": 5,
+    "p_one_sided": 0.03125
+   },
+   "H2": {
+    "child_only": 10,
+    "parent_only": 0,
+    "n": 10,
+    "p_one_sided": 0.0009765625
+   },
+   "context_vs_compute": {
+    "child_only": 10,
+    "parent_only": 0,
+    "n": 10,
+    "p_one_sided": 0.0009765625
+   }
+  },
+  "d2": {
+   "context": 18,
+   "raw": 18,
+   "scratch": 12,
+   "compute": 12,
+   "sealed": 30,
+   "H1": {
+    "child_only": 0,
+    "parent_only": 0,
+    "n": 0,
+    "p_one_sided": 1.0
+   },
+   "H2": {
+    "child_only": 6,
+    "parent_only": 0,
+    "n": 6,
+    "p_one_sided": 0.015625
+   },
+   "context_vs_compute": {
+    "child_only": 6,
+    "parent_only": 0,
+    "n": 6,
+    "p_one_sided": 0.015625
+   }
+  }
+ },
+ "scope": "method transfer across a structural boundary; no learned content transferred"
+}

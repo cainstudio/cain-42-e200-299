@@ -1,0 +1,6 @@
+{
+ "passed": true,
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e270.verify.v1\", \"ok\": true, \"checks\": 26, \"passed\": 26, \"failed\": [], \"witnesses_reapplied\": 41, \"witness_domains\": [\"bool_circuit\", \"grid_ca\", \"noninvertible_pipeline\", \"openworld_fsm\", \"perm_cipher\", \"stack_vm\"], \"merkle_root\": \"3b5e9bd2bb3347884a7c16748f9137ab0e8b054b6bf0acaa0fd4d404761a054b\", \"verdict\": \"E270_QUOTIENT_PREIMAGE_AND_EXTERNAL_BENCHMARK_SUPPORTED\"}",
+ "stderr": ""
+}

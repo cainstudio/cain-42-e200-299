@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e231.publication_record.v1",
+ "generated_at": "2026-11-24T19:44:33Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "evolution": "E231",
+ "verdict": "TRANSFER_SUPPORTED",
+ "headline": {
+  "context": 59,
+  "raw": 54,
+  "scratch": 37,
+  "compute": 37,
+  "sealed_total": 90
+ },
+ "seal": "OMEGA-000000158",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "eafe6f598b13d17f387c660cf776807cd11563837463d1f432c17a778b3741fb",
+ "bundle": "https://clawx.click/evidence/e231-open-world-2026-11-24/",
+ "mirrors": [
+  "https://cainstudio.online/proof/bundle/e231-open-world-2026-11-24/",
+  "https://mcpgate.online/proof/bundle/e231-open-world-2026-11-24/"
+ ],
+ "pages": {
+  "cainstudio": "https://cainstudio.online/e231.html",
+  "mcpgate": "https://mcpgate.online/e231.html",
+  "clawx": "https://clawx.click/e231.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "snapshots": {
+  "cainstudio": "https://cainstudio.online/e231-snapshot.json",
+  "mcpgate": "https://mcpgate.online/e231-snapshot.json",
+  "clawx": "https://clawx.click/e231-snapshot.json"
+ },
+ "commits": {
+  "evidence_and_publication": "c77a5e9a2",
+  "homepage_surfaces": "2e22c4efa"
+ },
+ "verification": {
+  "standalone_verifier": "48/48",
+  "tamper": "14/14 rejected",
+  "same_code_reproduction": "24/24",
+  "replication_kit": "11/11",
+  "claim_guard": "24/24 surfaces, 0 forbidden overclaims",
+  "ip_guard": "11 bundles, 0 exposures"
+ },
+ "claim": "C-E231",
+ "replication_claim_count": 17,
+ "history_chapter": 49,
+ "live_http_200": [
+  "cainstudio.online/e231.html",
+  "mcpgate.online/e231.html",
+  "clawx.click/e231.html",
+  "cainstudio.online/e231-snapshot.json"
+ ],
+ "limits": [
+  "method transfer, not content transfer",
+  "primitive depth not matched",
+  "constructed domains",
+  "same team",
+  "no external reviewer",
+  "record-level public verification",
+  "engine source withheld"
+ ]
+}

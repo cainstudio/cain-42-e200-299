@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.e231.status.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "state": "NOT RUN",
+ "reason": "Not part of the frozen E231 design. No fabrication; a negative or blocked status is preserved.",
+ "evaluation": "collective intelligence"
+}

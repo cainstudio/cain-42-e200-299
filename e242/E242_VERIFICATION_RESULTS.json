@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e242.verification.v1",
+ "generated_at": "2026-11-25T01:58:45Z",
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e242.verify.v1\", \"checks\": 70, \"passed\": 70, \"failed\": [], \"witnesses_reapplied\": 651, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.003569}",
+ "passed": true
+}

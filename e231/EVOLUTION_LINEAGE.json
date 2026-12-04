@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.e231.lineage.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "lineage": [
+  {
+   "id": "E179",
+   "status": "COMPOUNDING_NOT_ESTABLISHED",
+   "note": "two consecutive generations, 3-generation bar not met"
+  },
+  {
+   "id": "E180",
+   "status": "MULTIGEN_COMPOUNDING_NOT_SUPPORTED",
+   "note": "one generation 12->36 then flat to 6"
+  },
+  {
+   "id": "E183",
+   "status": "EXPLORATORY",
+   "note": "11/12 features; diagnosis gap; both runs"
+  },
+  {
+   "id": "E184",
+   "status": "CONFIRMATORY_ENDPOINT",
+   "note": "144-task endpoint"
+  },
+  {
+   "id": "E185",
+   "status": "AUDIT_NARROWED",
+   "note": "62/144 overlap; strict 6->14->28"
+  },
+  {
+   "id": "E186",
+   "status": "CONDITIONAL_NEAR_TRANSFER_ONLY",
+   "note": "6/6 replaced +0.001"
+  },
+  {
+   "id": "E187",
+   "status": "FAILED",
+   "note": "strengthening rules failed"
+  },
+  {
+   "id": "E188-V",
+   "status": "ENGINEERING_VERIFICATION",
+   "note": "record-level; no engine re-exec"
+  },
+  {
+   "id": "E200",
+   "status": "OTHER_SESSION",
+   "note": "constructed learner; not deployed"
+  },
+  {
+   "id": "E201",
+   "status": "PARTIAL_TWO_STEPS",
+   "note": "depth-4 control won"
+  },
+  {
+   "id": "E202",
+   "status": "EQUAL_SEARCH_LIBRARY_SUPPORTED",
+   "note": "library 105 vs 61"
+  },
+  {
+   "id": "E203",
+   "status": "NOT_SUPPORTED",
+   "note": "final advantage generalizes; two-step not"
+  },
+  {
+   "id": "E204",
+   "status": "SOURCE_SECRET_EVIDENCE_PUBLIC",
+   "note": "9/9, 0 exposures"
+  },
+  {
+   "id": "E205",
+   "status": "NOT_SUPPORTED",
+   "note": "second new-family; final holds 97 vs 73; two-step not"
+  },
+  {
+   "id": "E220",
+   "status": "PREREG_ONLY",
+   "note": "other session"
+  },
+  {
+   "id": "E230",
+   "status": "CLAIMED_OTHER_SESSION"
+  }
+ ]
+}

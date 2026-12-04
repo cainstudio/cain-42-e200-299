@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.e265.deviations.v1",
+ "deviations": [
+  {
+   "id": "D1",
+   "what": "first freeze replaced before any sealed evaluation",
+   "why": "pre-sealed NameError: the sealed loop used an undefined index",
+   "effect": "no sealed data existed; re-frozen v2 with the fix"
+  }
+ ]
+}

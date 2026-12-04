@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.e231.ip.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "source_public": false,
+ "codebase": "private repository/vault",
+ "public_bundles": 10,
+ "source_exposures": 0,
+ "source_commitments": "in preregistrations where published",
+ "private_full": "private vault",
+ "note": "E231 engine source will be withheld from the public bundle; public evidence + verifier only"
+}

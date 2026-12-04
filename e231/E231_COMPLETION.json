@@ -1,0 +1,137 @@
+{
+ "schema": "cain42.e231.completion.v1",
+ "generated_at": "2026-11-24T19:44:33Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "evolution": "E231",
+ "verdict": "TRANSFER_SUPPORTED",
+ "seal": "OMEGA-000000158",
+ "acceptance_criteria": [
+  {
+   "criterion": "lineage",
+   "status": "PASS",
+   "detail": "parent E205, prereg engine hash and executed engine hash, base commit 80cccd2"
+  },
+  {
+   "criterion": "fail_closed_authorization",
+   "status": "PARTIAL",
+   "detail": "OMEGA SEAL 158 authorizes publication; the local read-only experiment did not execute through MCPGate, and no such claim is made"
+  },
+  {
+   "criterion": "reproducible_infrastructure",
+   "status": "PASS",
+   "detail": "frozen preregistration, committed salts, published tasks, standalone verifier, same-code reproduction 24/24"
+  },
+  {
+   "criterion": "sealed_evaluation",
+   "status": "PASS",
+   "detail": "salt commitments verified before reveal; 30 sealed tasks per domain; promotion on development only"
+  },
+  {
+   "criterion": "fair_baselines",
+   "status": "PARTIAL",
+   "detail": "candidate budget and library-entry depth matched; primitive depth not matched because a macro composes up to 6 primitives; 48k primitive control included"
+  },
+  {
+   "criterion": "open_world_transfer",
+   "status": "PARTIAL",
+   "detail": "the procedure transferred across a structural boundary; learned content did not"
+  },
+  {
+   "criterion": "negative_transfer_measurement",
+   "status": "PASS",
+   "detail": "measured; 0 scratch-only wins, 22 method-only wins; random-macro arm also measured"
+  },
+  {
+   "criterion": "scientific_judgment_vs_controls",
+   "status": "NOT RUN",
+   "detail": "outside the frozen E231 design; no result claimed"
+  },
+  {
+   "criterion": "mathematics_evaluation",
+   "status": "NOT RUN",
+   "detail": "outside E231; no result claimed"
+  },
+  {
+   "criterion": "software_engineering_evaluation",
+   "status": "NOT RUN",
+   "detail": "outside E231; no result claimed"
+  },
+  {
+   "criterion": "controlled_rsi",
+   "status": "NOT RUN",
+   "detail": "E231 is a transfer test, not an RSI test; no RSI claim"
+  },
+  {
+   "criterion": "independent_verification",
+   "status": "PARTIAL",
+   "detail": "same-code reproduction in a separate process; no external reviewer and no third-party reproduction"
+  },
+  {
+   "criterion": "resource_accounting",
+   "status": "PASS",
+   "detail": "138.64 s experiment, 142.32 s reproduction, 0 model calls, $0"
+  },
+  {
+   "criterion": "failure_preservation",
+   "status": "PASS",
+   "detail": "DEVIATION-1, the random-macro arm and the non-significant margins are published"
+  },
+  {
+   "criterion": "ip_protection",
+   "status": "PASS",
+   "detail": "engine source withheld; IP guard found 0 exposures across 11 bundles"
+  },
+  {
+   "criterion": "public_consistency",
+   "status": "PASS",
+   "detail": "one signed research-status record, claim C-E231, replication 11/11, three sites and HF live HTTP 200"
+  }
+ ],
+ "completed": [
+  "open-world method-transfer experiment",
+  "signed evidence bundle + standalone verifier",
+  "14-case adversarial verification",
+  "same-code reproduction",
+  "public page, snapshot, claim, IP review, replication, history",
+  "three-site + HF synchronization"
+ ],
+ "partial": [
+  "transfer is method-only",
+  "primitive depth not matched",
+  "no external reviewer",
+  "experiment not executed through MCPGate"
+ ],
+ "blocked": [
+  "external benchmarks (SWE-bench, PaperBench, AstaBench, FrontierMath, GPQA Diamond): no authorized access/credentials",
+  "remote model providers: no approved endpoint/credentials",
+  "independent external reproduction: none"
+ ],
+ "not_run": [
+  "mathematics evaluation",
+  "software-engineering evaluation",
+  "causal reasoning evaluation",
+  "collective intelligence comparison",
+  "controlled recursive self-improvement"
+ ],
+ "answers": {
+  "what_parent_could_not": "apply a method acquired on string families to the structurally different E186 integer-tuple domain and beat a matched primitive search on sealed tasks",
+  "survived_independent_evaluation": "none by an external reviewer; the record survived frozen salts, sealed tasks, a 48/48 verifier, 14/14 tamper fixtures and 24/24 same-code reproduction",
+  "transferred": "the procedure, not the learned content",
+  "failed_or_regressed": "no negative transfer here; the random-macro arm was weaker (54 vs 59) and the extra primitive budget produced no gain",
+  "research_process_improved": "not tested in E231",
+  "fresh_seeds_and_replication": "three fresh committed salts, same-code reproduction; no independent replication",
+  "strongest_limitation": "method-only transfer with primitive depth not matched and no external reviewer",
+  "outside_reviewer_can_verify": "salt commitments, task manifests, per-task solved sets, exact McNemar/Holm recomputation, signature, Merkle root and the absence of engine source",
+  "ip_protected": "yes: evidence and verifier public, engine source withheld, 0 IP-guard exposures",
+  "next_experiment": "content transfer: learn macros on one domain, evaluate those exact macros on a second with no target-domain development, against a size-matched random-macro control"
+ },
+ "limits": [
+  "method transfer, not content transfer",
+  "primitive depth not matched",
+  "constructed domains",
+  "same team",
+  "no external reviewer",
+  "record-level public verification",
+  "engine source withheld"
+ ]
+}

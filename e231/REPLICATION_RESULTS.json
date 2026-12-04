@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.e231.replication.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "fresh_salts": 3,
+ "same_code_reproduction": {
+  "agreement": true,
+  "checks": "24/24",
+  "wall_s": 142.32,
+  "method": "engine packages copied to a temporary directory; separate Python process (-I); fresh PYTHONHASHSEED; salts loaded from the private store"
+ },
+ "independent_reviewer": false,
+ "external_replication": false,
+ "note": "three committed salts are independent task sets, not independent reviewers; same-code reproduction is not a third-party reproduction."
+}

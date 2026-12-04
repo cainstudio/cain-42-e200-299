@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e240.verification.v1",
+ "generated_at": "2026-11-25T01:46:49Z",
+ "returncode": 0,
+ "passed": true,
+ "output": "{\"schema\": \"cain42.e240.verify.v1\", \"ok\": true, \"checks\": 17, \"passed\": 17, \"failed\": [], \"witnesses_reapplied\": 24, \"merkle_root\": \"9e0cb8fddcc0c9aab18cf2768176b23d4687ccc83c9c6e106c0207426e42bf94\", \"verdict\": \"UNIFIED_GOVERNED_ORGANISM_PARTIAL\"}"
+}

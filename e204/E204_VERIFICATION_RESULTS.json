@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e204.verification.v1",
+ "generated_at": "2026-11-24T18:59:27Z",
+ "returncode": 0,
+ "output": "{\"checks\": 15, \"passed\": 15, \"ok\": true, \"verification\": \"E204 source-secret evidence fabric\"}",
+ "passed": true
+}

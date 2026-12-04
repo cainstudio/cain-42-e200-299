@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e237.campaign_verification.v1",
+ "generated_at": "2026-11-25T00:45:44Z",
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e237.campaign_verify.v1\", \"checks\": 28, \"passed\": 28, \"failed\": []}",
+ "passed": true
+}

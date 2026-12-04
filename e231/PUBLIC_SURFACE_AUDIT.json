@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.e231.surfaces.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "surfaces": [
+  "e201.html",
+  "e202.html",
+  "e203.html",
+  "e204 source-secret",
+  "e205.html",
+  "ip.html",
+  "rsi-claims.json 16",
+  "replication 10/10",
+  "history 47"
+ ],
+ "stale": "none newly identified; E203/E205 are the latest scientific; E204 is the IP layer"
+}

@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e296.verify.v1\", \"checks\": 40, \"passed\": 40, \"failed\": [], \"verdict\": \"HYPOTHESIS_SPACE_PINNING_SUPPORTED\"}",
+ "passed": true
+}

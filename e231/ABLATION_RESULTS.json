@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.e231.ablations.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "arms": {
+  "context": {
+   "role": "method with learned macros",
+   "sealed": 59
+  },
+  "raw": {
+   "role": "method seeded with 16 random macros",
+   "sealed": 54
+  },
+  "scratch": {
+   "role": "primitive depth-4, 24k candidates",
+   "sealed": 37
+  },
+  "compute": {
+   "role": "primitive depth-4, 48k candidates",
+   "sealed": 37
+  }
+ },
+ "note": "the arms isolate selective learned memory (context vs raw), library presence (raw/context vs scratch) and candidate budget (compute vs scratch)."
+}

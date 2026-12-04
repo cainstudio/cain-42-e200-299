@@ -1,0 +1,6 @@
+{
+ "passed": true,
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e262.verify.v1\", \"ok\": true, \"checks\": 24, \"passed\": 24, \"failed\": [], \"witnesses_reapplied\": 36, \"witness_domains\": [\"bool_circuit\", \"grid_ca\", \"openworld_fsm\", \"perm_cipher\", \"stack_vm\"], \"merkle_root\": \"1c2511ea3195f0b954e163ac725c26f8d9b0db713ecf6fae5a476ca0864f88dc\", \"verdict\": \"E262_INDEPENDENTLY_REPRODUCIBLE_RECURSIVE_ORGANISM_SUPPORTED\"}",
+ "stderr": ""
+}

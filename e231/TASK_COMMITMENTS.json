@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.e231.task_commitments.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "sealed": {
+  "d0": "50a6cbca99d1ec8ece525dcfafa7ab17b4040c92719aa654bec19c31e0483d48",
+  "d1": "e435226e2e13fbdf5baa112c658b2856f81a44209939f55fa760e33238ccfbdb",
+  "d2": "15f5a5c4eb61685901f615ec72ccc4837c180a79284474390ade00a021718e40"
+ },
+ "dev": {
+  "d0": "e8da37dd8ea5fcdd2afb433e7094e4949259b4f55110d981f59f826e943fc953",
+  "d1": "479a58baac40016c9bf982ed0525f41a8341430b3c6f936291b4c999dfd54a82",
+  "d2": "d202c28111c2d7473e3179f0bc66e34cdda5476825abab721aedabde49ad7b76"
+ },
+ "counts": {
+  "sealed": {
+   "d0": 30,
+   "d1": 30,
+   "d2": 30
+  },
+  "dev": {
+   "d0": 30,
+   "d1": 30,
+   "d2": 30
+  }
+ },
+ "note": "Task data and per-task outcomes are published in E231_SEALED_TASKS.json and E231_DEV_TASKS.json; these are the SHA-256 commitments."
+}

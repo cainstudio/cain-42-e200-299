@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e248.verification.v1",
+ "generated_at": "2026-11-25T11:06:05Z",
+ "returncode": 0,
+ "passed": true,
+ "output": "{\"schema\": \"cain42.e248.verify.v1\", \"ok\": true, \"checks\": 20, \"passed\": 20, \"failed\": [], \"witnesses_reapplied\": 9, \"merkle_root\": \"73a206e029ab2fa4a8b2a44210c46732c1a677a5280386ad16eac5debbbcdcae\", \"verdict\": \"E248_ROBUST_RECURSIVE_INTELLIGENCE_PARTIAL\"}"
+}

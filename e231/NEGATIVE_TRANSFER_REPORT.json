@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.e231.negative_transfer.v1",
+ "generated_at": "2026-11-24T19:40:58Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "scratch_only": 0,
+ "context_only": 22,
+ "verdict": "NO_NEGATIVE_TRANSFER_OBSERVED",
+ "interpretation": "every scratch solve is also a method solve; the method adds 22 sealed solves. The random-macro arm also beat scratch, so most of the gain is from having some macro library; selective memory adds 5 tasks."
+}

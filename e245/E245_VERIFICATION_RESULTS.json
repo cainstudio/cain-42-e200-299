@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e245.verification.v1",
+ "generated_at": "2026-11-25T02:53:25Z",
+ "returncode": 0,
+ "passed": true,
+ "output": "{\"schema\": \"cain42.e245.verify.v1\", \"ok\": true, \"checks\": 19, \"passed\": 19, \"failed\": [], \"witnesses_reapplied\": 7, \"merkle_root\": \"bccc10ad5e1d0f6672ba539cfc0309af5a5059989cd5cc822a9af4eca4a086af\", \"verdict\": \"E245_RECURSIVE_AST_BREAKTHROUGH_PARTIAL\"}"
+}

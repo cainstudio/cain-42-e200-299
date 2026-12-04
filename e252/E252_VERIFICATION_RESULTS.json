@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e252.verify.v1\", \"checks\": 36, \"passed\": 36, \"failed\": [], \"verdict\": \"PARTIAL\", \"hypotheses\": {\"H1_split_gt_G0\": \"SUPPORTED\", \"H3_split_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}",
+ "passed": true
+}

@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.e235.status.v1",
+ "generated_at": "2026-11-24T22:03:58Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "state": "FINISHED",
+ "note": "Run completed, verified 38/38, tamper 15/15, sealed and published. Hypothesis verdict NOT_SUPPORTED.",
+ "updated_at": "2026-11-25",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000169"
+}

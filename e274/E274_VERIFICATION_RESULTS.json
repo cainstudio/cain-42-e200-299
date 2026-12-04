@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e274.verify.v1\", \"checks\": 31, \"passed\": 31, \"failed\": [], \"counts\": {\"opus\": 90, \"opus_extra\": 60, \"original\": 30, \"sealed\": 540}, \"spend_usd\": 3.7771, \"verdict\": \"PARTIAL\", \"external_review\": \"NOT_OBTAINED\"}",
+ "passed": true
+}

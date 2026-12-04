@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e293.verification.v1\", \"checks\": 14, \"passed\": 14, \"failed\": [], \"verdict\": \"QUORUM_THRESHOLD_CONFIRMED\", \"false_accepts\": {\"protocol\": 0, \"independent\": 6}, \"headline\": {\"q3_1\": 21, \"q3_2\": 1, \"q5_2\": 21, \"q5_3\": 1, \"q7_3\": 21, \"q7_4\": 1, \"q5_2_rep\": 23}}",
+ "passed": true
+}

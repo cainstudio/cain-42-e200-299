@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e201.verification.v1",
+ "generated_at": "2026-11-24T18:10:50Z",
+ "returncode": 0,
+ "output": "{\"checks\": 47, \"passed\": 47, \"ok\": true, \"verification\": \"E201 record; engine source withheld; depth-4 control\"}",
+ "passed": true
+}

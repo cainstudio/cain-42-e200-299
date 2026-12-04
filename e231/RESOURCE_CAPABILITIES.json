@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.e231.resources.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "external_benchmarks": "BLOCKED (no authorized access/credentials for SWE-bench, PaperBench, AstaBench, FrontierMath, GPQA)",
+ "remote_models": "BLOCKED (no approved remote endpoint/credentials); local deterministic engine only",
+ "compute": "CPU one host; no paid GPU; no subscriptions",
+ "api_spend_usd": 0.0,
+ "model_calls": 0,
+ "available": "E186 integer engine, E202/E205 string method, E204 IP fabric, local verifiers, three public sites + HF"
+}

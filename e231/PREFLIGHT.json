@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.e231.preflight.v1",
+ "generated_at": "2026-11-24T19:24:02Z",
+ "head": "00fc4603652c6820e8ab988e3a5d76e23f1282c6",
+ "log": [
+  "00fc46036 E230: coordination claim",
+  "4af3da082 provenance manifest for deploy by 4b",
+  "3437a1d63 FAQ: drop questions about withdrawn packages",
+  "312275550 Owner directive: withdraw all public packages (PROOFLOOP, FALSEWORK, MCPGate Connect, cainstudio SDK); docs and pages updated; stop daily re-signing",
+  "3ac1e51a4 E205 second new-family replication: final advantage holds, two-step NOT_SUPPORTED",
+  "9decf2ed7 PBFT: durable left-view vote (deployed on cain-mr-03), incident update, evidence bundle, feed row",
+  "2d050dd78 E204 source-secret evidence fabric: 9/9 public, 0 source exposures",
+  "ca836d782 E220 preregistration + analyzer: combined library rules, growth-matched controls, 8 generations",
+  "256b044c9 E203 tamper: 9/9 after fixing the verdict no-op",
+  "8fc86a2f9 E203 tamper correction: 8/8 (no-op fixture removed)"
+ ],
+ "directive": "E203 open-world intelligence; repository E203 exists (closed-set new-family); E205 latest completed; E220 prereg; E230 claimed by another session; next unused canonical E231",
+ "verified": [
+  "E203 new-family replication (NOT_SUPPORTED two-step; final advantage)",
+  "E204 source-secret evidence (seal 155)",
+  "E205 second new-family (final advantage holds; two-step NOT)",
+  "E202 equal-search (final 105 vs 61)",
+  "E201 program-disjoint (depth-4 won)",
+  "E200 other-session constructed learner (not deployed)"
+ ],
+ "no_overwrite": "E203/E204/E205 preserved; E231 is new; E230 untouched"
+}

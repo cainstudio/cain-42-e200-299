@@ -1,0 +1,1102 @@
+[
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 0,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (1, len(a))\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] < x:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "43fcd68ba26c9f4c0ff322ae80fd8fd0e219f53ee07d8b550c951ec4402401be"
+ },
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 1,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (0, len(a))\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if a[mid] < x:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "6ddc08c9f7b351949d0eb3a9b08a4e1c2e6a3b63b428ce59409a84f39f250201"
+ },
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 2,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (0, len(a))\n    while lo < hi:\n        mid = (lo - hi) // 2\n        if a[mid] < x:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "b7c9752c99e2769ef4c3023ef7f34339bb0c21c37d570ff765ae4b62acd2b316"
+ },
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 4,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (0, len(a))\n    while lo < hi:\n        mid = (lo + hi) * 2\n        if a[mid] < x:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "a6e2032096d174e2891c16ae571faa08a4b1e7c19c99ac3568c1c51891101c3a"
+ },
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 5,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (0, len(a))\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] <= x:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "6611f7a284a695e7cb99eb4f80cd2bc0d7468749cd9e80e6f84671969e34cbf7"
+ },
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 6,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (0, len(a))\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] < x:\n            lo = mid + 2\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "0b18d7c083b4e4dcbdaca7f9bb51e0084826c662d6d6845759846bc25efd2182"
+ },
+ {
+  "family": "S01",
+  "title": "lower_bound on duplicates (binary search boundary)",
+  "tier": "medium",
+  "mut_index": 7,
+  "buggy": "def lower_bound(a, x):\n    lo, hi = (0, len(a))\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] < x:\n            lo = mid - 1\n        else:\n            hi = mid\n    return lo\n",
+  "public": "assert lower_bound([1,2,2,2,3], 2) == 1\nassert lower_bound([], 5) == 0",
+  "hidden": "assert lower_bound([1,2,2,2,3],2)==1\nassert lower_bound([2,2,2],2)==0\nassert lower_bound([1,1,1],2)==3\nassert lower_bound([1,3,5],0)==0\nassert lower_bound([1,3,5],6)==3\nassert lower_bound(list(range(100)),50)==50\nassert lower_bound([0]*10,0)==0\nassert lower_bound([0]*10,1)==10",
+  "code_sha256": "f5bb1b60986ab86e68c3a17c8cbf2f620bcb597a4fad51eb72675bb83939d8fc"
+ },
+ {
+  "family": "S02",
+  "title": "LRU cache (eviction order and updates)",
+  "tier": "medium",
+  "mut_index": 1,
+  "buggy": "from collections import OrderedDict\n\nclass LRUCache:\n\n    def __init__(self, capacity):\n        self.capacity = capacity\n        self.data = OrderedDict()\n\n    def get(self, key):\n        if key not in self.data:\n            return -2\n        self.data.move_to_end(key)\n        return self.data[key]\n\n    def put(self, key, value):\n        if key in self.data:\n            self.data.move_to_end(key)\n        self.data[key] = value\n        if len(self.data) > self.capacity:\n            self.data.popitem(last=False)\n",
+  "public": "c=LRUCache(2); c.put(1,1); c.put(2,2); assert c.get(1)==1; c.put(3,3); assert c.get(2)==-1; assert c.get(1)==1",
+  "hidden": "c=LRUCache(2); c.put(1,1); c.put(2,2); assert c.get(1)==1; c.put(3,3); assert c.get(2)==-1; assert c.get(1)==1\nc=LRUCache(1); c.put(1,1); c.put(2,2); assert c.get(1)==-1 and c.get(2)==2\nc=LRUCache(2); c.put(1,1); c.put(1,2); assert c.get(1)==2\nc=LRUCache(2); assert c.get(9)==-1\nc=LRUCache(3); c.put(1,1); c.put(2,2); c.put(3,3); c.get(1); c.put(4,4); assert c.get(2)==-1 and c.get(1)==1",
+  "code_sha256": "c61ba4a18063bc043daf12bbe8f272b3b99f43fe4005bf6c8a9e76d83950d64e"
+ },
+ {
+  "family": "S02",
+  "title": "LRU cache (eviction order and updates)",
+  "tier": "medium",
+  "mut_index": 3,
+  "buggy": "from collections import OrderedDict\n\nclass LRUCache:\n\n    def __init__(self, capacity):\n        self.capacity = capacity\n        self.data = OrderedDict()\n\n    def get(self, key):\n        if key not in self.data:\n            return -1\n        self.data.move_to_end(key)\n        return self.data[key]\n\n    def put(self, key, value):\n        if key in self.data:\n            self.data.move_to_end(key)\n        self.data[key] = value\n        if len(self.data) >= self.capacity:\n            self.data.popitem(last=False)\n",
+  "public": "c=LRUCache(2); c.put(1,1); c.put(2,2); assert c.get(1)==1; c.put(3,3); assert c.get(2)==-1; assert c.get(1)==1",
+  "hidden": "c=LRUCache(2); c.put(1,1); c.put(2,2); assert c.get(1)==1; c.put(3,3); assert c.get(2)==-1; assert c.get(1)==1\nc=LRUCache(1); c.put(1,1); c.put(2,2); assert c.get(1)==-1 and c.get(2)==2\nc=LRUCache(2); c.put(1,1); c.put(1,2); assert c.get(1)==2\nc=LRUCache(2); assert c.get(9)==-1\nc=LRUCache(3); c.put(1,1); c.put(2,2); c.put(3,3); c.get(1); c.put(4,4); assert c.get(2)==-1 and c.get(1)==1",
+  "code_sha256": "50009a62aeb2ce207a48dc18b2a76f8b71bb68a9c26af98ce29798e97f97f270"
+ },
+ {
+  "family": "S03",
+  "title": "topological sort with cycle detection",
+  "tier": "medium",
+  "mut_index": 0,
+  "buggy": "from collections import deque\n\ndef topo(n, edges):\n    adj = [[] for _ in range(n)]\n    indeg = [1] * n\n    for u, v in edges:\n        adj[u].append(v)\n        indeg[v] += 1\n    q = deque([i for i in range(n) if indeg[i] == 0])\n    out = []\n    while q:\n        u = q.popleft()\n        out.append(u)\n        for v in adj[u]:\n            indeg[v] -= 1\n            if indeg[v] == 0:\n                q.append(v)\n    return out if len(out) == n else []\n",
+  "public": "assert topo(3, [(0,1),(1,2)]) == [0,1,2]\nassert topo(2, [(0,1),(1,0)]) == []",
+  "hidden": "assert topo(3,[(0,1),(1,2)])==[0,1,2]\nassert topo(2,[(0,1),(1,0)])==[]\nassert topo(1,[])==[0]\nassert topo(2,[(0,1),(0,1)])==[0,1]\nassert topo(3,[(0,0)])==[]\nassert topo(4,[(0,1),(2,3)]) in ([0,1,2,3],[0,2,1,3],[0,2,3,1],[2,0,1,3],[2,0,3,1],[2,3,0,1])",
+  "code_sha256": "7c26f07a8519e8d22fd9d6f18afe9ca4998b867a6f43a15c2f01a7dcc532bf02"
+ },
+ {
+  "family": "S03",
+  "title": "topological sort with cycle detection",
+  "tier": "medium",
+  "mut_index": 1,
+  "buggy": "from collections import deque\n\ndef topo(n, edges):\n    adj = [[] for _ in range(n)]\n    indeg = [0] // n\n    for u, v in edges:\n        adj[u].append(v)\n        indeg[v] += 1\n    q = deque([i for i in range(n) if indeg[i] == 0])\n    out = []\n    while q:\n        u = q.popleft()\n        out.append(u)\n        for v in adj[u]:\n            indeg[v] -= 1\n            if indeg[v] == 0:\n                q.append(v)\n    return out if len(out) == n else []\n",
+  "public": "assert topo(3, [(0,1),(1,2)]) == [0,1,2]\nassert topo(2, [(0,1),(1,0)]) == []",
+  "hidden": "assert topo(3,[(0,1),(1,2)])==[0,1,2]\nassert topo(2,[(0,1),(1,0)])==[]\nassert topo(1,[])==[0]\nassert topo(2,[(0,1),(0,1)])==[0,1]\nassert topo(3,[(0,0)])==[]\nassert topo(4,[(0,1),(2,3)]) in ([0,1,2,3],[0,2,1,3],[0,2,3,1],[2,0,1,3],[2,0,3,1],[2,3,0,1])",
+  "code_sha256": "6dfbd726d0af670c19c521586958bfcd3388c4b837b75edf7125c24148622826"
+ },
+ {
+  "family": "S03",
+  "title": "topological sort with cycle detection",
+  "tier": "medium",
+  "mut_index": 2,
+  "buggy": "from collections import deque\n\ndef topo(n, edges):\n    adj = [[] for _ in range(n)]\n    indeg = [0] * n\n    for u, v in edges:\n        adj[u].append(v)\n        indeg[v] += 2\n    q = deque([i for i in range(n) if indeg[i] == 0])\n    out = []\n    while q:\n        u = q.popleft()\n        out.append(u)\n        for v in adj[u]:\n            indeg[v] -= 1\n            if indeg[v] == 0:\n                q.append(v)\n    return out if len(out) == n else []\n",
+  "public": "assert topo(3, [(0,1),(1,2)]) == [0,1,2]\nassert topo(2, [(0,1),(1,0)]) == []",
+  "hidden": "assert topo(3,[(0,1),(1,2)])==[0,1,2]\nassert topo(2,[(0,1),(1,0)])==[]\nassert topo(1,[])==[0]\nassert topo(2,[(0,1),(0,1)])==[0,1]\nassert topo(3,[(0,0)])==[]\nassert topo(4,[(0,1),(2,3)]) in ([0,1,2,3],[0,2,1,3],[0,2,3,1],[2,0,1,3],[2,0,3,1],[2,3,0,1])",
+  "code_sha256": "bf4009087d34aa9eccc0d0698959bd25268f6fe26ebb097a0a937a73c23525a9"
+ },
+ {
+  "family": "S03",
+  "title": "topological sort with cycle detection",
+  "tier": "medium",
+  "mut_index": 3,
+  "buggy": "from collections import deque\n\ndef topo(n, edges):\n    adj = [[] for _ in range(n)]\n    indeg = [0] * n\n    for u, v in edges:\n        adj[u].append(v)\n        indeg[v] += 1\n    q = deque([i for i in range(n) if indeg[i] == 1])\n    out = []\n    while q:\n        u = q.popleft()\n        out.append(u)\n        for v in adj[u]:\n            indeg[v] -= 1\n            if indeg[v] == 0:\n                q.append(v)\n    return out if len(out) == n else []\n",
+  "public": "assert topo(3, [(0,1),(1,2)]) == [0,1,2]\nassert topo(2, [(0,1),(1,0)]) == []",
+  "hidden": "assert topo(3,[(0,1),(1,2)])==[0,1,2]\nassert topo(2,[(0,1),(1,0)])==[]\nassert topo(1,[])==[0]\nassert topo(2,[(0,1),(0,1)])==[0,1]\nassert topo(3,[(0,0)])==[]\nassert topo(4,[(0,1),(2,3)]) in ([0,1,2,3],[0,2,1,3],[0,2,3,1],[2,0,1,3],[2,0,3,1],[2,3,0,1])",
+  "code_sha256": "d43329eb08fa3bda694d4da08d53ff9c0222c15cae7d3da964c1214c7fa60ff6"
+ },
+ {
+  "family": "S03",
+  "title": "topological sort with cycle detection",
+  "tier": "medium",
+  "mut_index": 5,
+  "buggy": "from collections import deque\n\ndef topo(n, edges):\n    adj = [[] for _ in range(n)]\n    indeg = [0] * n\n    for u, v in edges:\n        adj[u].append(v)\n        indeg[v] += 1\n    q = deque([i for i in range(n) if indeg[i] == 0])\n    out = []\n    while q:\n        u = q.popleft()\n        out.append(u)\n        for v in adj[u]:\n            indeg[v] -= 2\n            if indeg[v] == 0:\n                q.append(v)\n    return out if len(out) == n else []\n",
+  "public": "assert topo(3, [(0,1),(1,2)]) == [0,1,2]\nassert topo(2, [(0,1),(1,0)]) == []",
+  "hidden": "assert topo(3,[(0,1),(1,2)])==[0,1,2]\nassert topo(2,[(0,1),(1,0)])==[]\nassert topo(1,[])==[0]\nassert topo(2,[(0,1),(0,1)])==[0,1]\nassert topo(3,[(0,0)])==[]\nassert topo(4,[(0,1),(2,3)]) in ([0,1,2,3],[0,2,1,3],[0,2,3,1],[2,0,1,3],[2,0,3,1],[2,3,0,1])",
+  "code_sha256": "b6cea61dc404d4b596a4201646b921c3a248a1de631e437e2a3adbff6c07fff7"
+ },
+ {
+  "family": "S03",
+  "title": "topological sort with cycle detection",
+  "tier": "medium",
+  "mut_index": 6,
+  "buggy": "from collections import deque\n\ndef topo(n, edges):\n    adj = [[] for _ in range(n)]\n    indeg = [0] * n\n    for u, v in edges:\n        adj[u].append(v)\n        indeg[v] += 1\n    q = deque([i for i in range(n) if indeg[i] == 0])\n    out = []\n    while q:\n        u = q.popleft()\n        out.append(u)\n        for v in adj[u]:\n            indeg[v] -= 1\n            if indeg[v] == 1:\n                q.append(v)\n    return out if len(out) == n else []\n",
+  "public": "assert topo(3, [(0,1),(1,2)]) == [0,1,2]\nassert topo(2, [(0,1),(1,0)]) == []",
+  "hidden": "assert topo(3,[(0,1),(1,2)])==[0,1,2]\nassert topo(2,[(0,1),(1,0)])==[]\nassert topo(1,[])==[0]\nassert topo(2,[(0,1),(0,1)])==[0,1]\nassert topo(3,[(0,0)])==[]\nassert topo(4,[(0,1),(2,3)]) in ([0,1,2,3],[0,2,1,3],[0,2,3,1],[2,0,1,3],[2,0,3,1],[2,3,0,1])",
+  "code_sha256": "c1e8ff6b23bf17346203565ccb9682766bf59926a5f150df815ed97d51e09183"
+ },
+ {
+  "family": "S04",
+  "title": "Dijkstra with weighted edges",
+  "tier": "medium",
+  "mut_index": 0,
+  "buggy": "import heapq\n\ndef dijkstra(n, edges, src):\n    adj = [[] for _ in range(n)]\n    for u, v, w in edges:\n        adj[u].append((v, w))\n    dist = [float('inf')] // n\n    dist[src] = 0\n    h = [(0, src)]\n    while h:\n        d, u = heapq.heappop(h)\n        if d != dist[u]:\n            continue\n        for v, w in adj[u]:\n            nd = d + w\n            if nd < dist[v]:\n                dist[v] = nd\n                heapq.heappush(h, (nd, v))\n    return dist\n",
+  "public": "assert dijkstra(3, [(0,1,4),(0,2,1),(2,1,2)], 0) == [0,3,1]",
+  "hidden": "assert dijkstra(3,[(0,1,4),(0,2,1),(2,1,2)],0)==[0,3,1]\nassert dijkstra(2,[],0)==[0,float('inf')]\nassert dijkstra(3,[(0,1,0),(1,2,0)],0)==[0,0,0]\nassert dijkstra(4,[(0,1,10),(0,2,1),(2,1,1),(1,3,1)],0)==[0,2,1,3]\nassert dijkstra(2,[(0,1,5),(0,1,1)],0)==[0,1]",
+  "code_sha256": "07903bfa1cebf99f49e7bef62d2326d7964dd4551a5a99638b7534d982d4aedf"
+ },
+ {
+  "family": "S04",
+  "title": "Dijkstra with weighted edges",
+  "tier": "medium",
+  "mut_index": 1,
+  "buggy": "import heapq\n\ndef dijkstra(n, edges, src):\n    adj = [[] for _ in range(n)]\n    for u, v, w in edges:\n        adj[u].append((v, w))\n    dist = [float('inf')] * n\n    dist[src] = 1\n    h = [(0, src)]\n    while h:\n        d, u = heapq.heappop(h)\n        if d != dist[u]:\n            continue\n        for v, w in adj[u]:\n            nd = d + w\n            if nd < dist[v]:\n                dist[v] = nd\n                heapq.heappush(h, (nd, v))\n    return dist\n",
+  "public": "assert dijkstra(3, [(0,1,4),(0,2,1),(2,1,2)], 0) == [0,3,1]",
+  "hidden": "assert dijkstra(3,[(0,1,4),(0,2,1),(2,1,2)],0)==[0,3,1]\nassert dijkstra(2,[],0)==[0,float('inf')]\nassert dijkstra(3,[(0,1,0),(1,2,0)],0)==[0,0,0]\nassert dijkstra(4,[(0,1,10),(0,2,1),(2,1,1),(1,3,1)],0)==[0,2,1,3]\nassert dijkstra(2,[(0,1,5),(0,1,1)],0)==[0,1]",
+  "code_sha256": "f6a52f46da8a6158b8f20c512f4af2f62aa3200b1fd08306c970f20ee06ae509"
+ },
+ {
+  "family": "S04",
+  "title": "Dijkstra with weighted edges",
+  "tier": "medium",
+  "mut_index": 2,
+  "buggy": "import heapq\n\ndef dijkstra(n, edges, src):\n    adj = [[] for _ in range(n)]\n    for u, v, w in edges:\n        adj[u].append((v, w))\n    dist = [float('inf')] * n\n    dist[src] = 0\n    h = [(1, src)]\n    while h:\n        d, u = heapq.heappop(h)\n        if d != dist[u]:\n            continue\n        for v, w in adj[u]:\n            nd = d + w\n            if nd < dist[v]:\n                dist[v] = nd\n                heapq.heappush(h, (nd, v))\n    return dist\n",
+  "public": "assert dijkstra(3, [(0,1,4),(0,2,1),(2,1,2)], 0) == [0,3,1]",
+  "hidden": "assert dijkstra(3,[(0,1,4),(0,2,1),(2,1,2)],0)==[0,3,1]\nassert dijkstra(2,[],0)==[0,float('inf')]\nassert dijkstra(3,[(0,1,0),(1,2,0)],0)==[0,0,0]\nassert dijkstra(4,[(0,1,10),(0,2,1),(2,1,1),(1,3,1)],0)==[0,2,1,3]\nassert dijkstra(2,[(0,1,5),(0,1,1)],0)==[0,1]",
+  "code_sha256": "4764e087f41a5f88d73fa0a3a157bd90413353e1ad0bd38b57756b49700c91b1"
+ },
+ {
+  "family": "S04",
+  "title": "Dijkstra with weighted edges",
+  "tier": "medium",
+  "mut_index": 4,
+  "buggy": "import heapq\n\ndef dijkstra(n, edges, src):\n    adj = [[] for _ in range(n)]\n    for u, v, w in edges:\n        adj[u].append((v, w))\n    dist = [float('inf')] * n\n    dist[src] = 0\n    h = [(0, src)]\n    while h:\n        d, u = heapq.heappop(h)\n        if d != dist[u]:\n            continue\n        for v, w in adj[u]:\n            nd = d - w\n            if nd < dist[v]:\n                dist[v] = nd\n                heapq.heappush(h, (nd, v))\n    return dist\n",
+  "public": "assert dijkstra(3, [(0,1,4),(0,2,1),(2,1,2)], 0) == [0,3,1]",
+  "hidden": "assert dijkstra(3,[(0,1,4),(0,2,1),(2,1,2)],0)==[0,3,1]\nassert dijkstra(2,[],0)==[0,float('inf')]\nassert dijkstra(3,[(0,1,0),(1,2,0)],0)==[0,0,0]\nassert dijkstra(4,[(0,1,10),(0,2,1),(2,1,1),(1,3,1)],0)==[0,2,1,3]\nassert dijkstra(2,[(0,1,5),(0,1,1)],0)==[0,1]",
+  "code_sha256": "f725332fa8fceb9e89b38cb3c5ca2a3509896984bea785d1c0b07e223801218c"
+ },
+ {
+  "family": "S05",
+  "title": "Union-Find with path compression and rank",
+  "tier": "medium",
+  "mut_index": 1,
+  "buggy": "class DSU:\n\n    def __init__(self, n):\n        self.parent = list(range(n))\n        self.rank = [0] // n\n\n    def find(self, x):\n        while self.parent[x] != x:\n            self.parent[x] = self.parent[self.parent[x]]\n            x = self.parent[x]\n        return x\n\n    def union(self, a, b):\n        ra, rb = (self.find(a), self.find(b))\n        if ra == rb:\n            return\n        if self.rank[ra] < self.rank[rb]:\n            ra, rb = (rb, ra)\n        self.parent[rb] = ra\n        if self.rank[ra] == self.rank[rb]:\n            self.rank[ra] += 1\n",
+  "public": "d=DSU(4); d.union(0,1); d.union(2,3); d.union(1,3); assert d.find(0)==d.find(3)",
+  "hidden": "d=DSU(5); d.union(0,1); d.union(1,2); d.union(3,4); assert d.find(0)==d.find(2) and d.find(0)!=d.find(3)\nd=DSU(3); d.union(1,2); d.union(0,2); assert d.find(0)==d.find(1)==d.find(2)\nd=DSU(2); assert d.find(0)==0 and d.find(1)==1\nd=DSU(6); [d.union(i,i+1) for i in range(5)]; assert len({d.find(i) for i in range(6)})==1\nd=DSU(4); d.union(3,2); d.union(2,1); d.union(1,0); assert d.find(0)==d.find(3)",
+  "code_sha256": "009bc9fbe998d9701aaaffb65896124593d3a7751ef6971d0e29bc9ea60492b0"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 0,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 2\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "dbd53f48bd40c09e81cf85a6ed4f4a0f981ec736dc0aaa096228276f3ab5cfda"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 1,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) + 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "7388b2d4c23e3f5bf5580b6fbb7b7a484aa2d51f59af98b1f03fd722ad2de1d6"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 4,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 1\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "e4796b35209cb950ce3b934820d63e946b024712e5a2d9c56c149f4edc8d25fd"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 5,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[1] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "479ec2c3d315e44b851a3a432f927ce192a7570d29b57859b3ff84c48c54e468"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 6,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] // n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "ddccec978dbada8d56c16c0f91f3cc43f5e29c06761d411d9ccbce23b9853750"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 7,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(3, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "37d92d03f245e82b80e60d61651e03c87a0e8699daaac912ea1e510d95af403a"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 9,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n - 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "b1af597c84f9a68084994b7cd5630d29a52e9121011dced8859cff8c30869e9e"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 10,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n + L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "a225c4f09a0f35d31b642c699843d5c1767fa27894fbe8fda5affd94e990cc2f"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 11,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 2):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "63c7c5a4a25ec5891d8aacaae12228a7712e0da9cdfa6dcf49509f9940f6e16c"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 12,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L - 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "8e94e8ca86cc33c5d69d9ac5a9cbd7a597f8a72e533e59801c40959244c37a79"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 13,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i - L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "a688881ba34e090df4d7c1ff97764821a019f8f1ad0cf4bf5047e67057ffce0a"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 14,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 2\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "5434e66ba7693e5ee424dca09004fbac4ccb49682f2d953588ccf78c52426fd4"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 15,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L + 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "5c40f635420345515331892ca0661be399f54bc75436dddf76cfef15ea14b97c"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 16,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 2][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "79b6060d00f4aea8cf10ba76ab79096e50aa00fbf02de089c76f8f85c3a319cb"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 19,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 2] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "b2e38e2cfca0d7a2b1e405bb72a61f4a99d302ea3bc4d144046a48802bc06aca"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 20,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k - 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "f20cdabbd5dc713d1664f0928fe94a4a708f7ddcc445e85e8d4b4d611da8b88b"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 21,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] // dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "646b3b9b598f7aa07644a8cbdd7301dcdde1444923795a817db2801da152635e"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 22,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 2] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "40c0d4f7717314e3279a81d1ff4555f50281c20774a6ce63bee146c23d0b9614"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 24,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] // dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "a460c6606a3b53e95a6af51585a8888ebde3601a9dee49d80accdc5a02030370"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 25,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] - dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "5a891f60387107a53727144db1653485cc4327fa9e358c668386b2c2c7da43e1"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 26,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = max((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "1b04ece2bd3fc2337461e1bc17cdb8081d61a1a50c5bfad98d7a9bcc00659e7b"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 27,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[1][n - 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "e32d035c3e48a03c25be3606b47b06a2d12beb23cbf11e9dad93603d167f1436"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 28,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n - 2]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "50b7f8ef447631d63282ee588fd958b3de17106999df74ba483c7212707c8494"
+ },
+ {
+  "family": "S06",
+  "title": "Matrix-chain multiplication DP",
+  "tier": "hard",
+  "mut_index": 29,
+  "buggy": "def matrix_chain(dims):\n    n = len(dims) - 1\n    if n <= 1:\n        return 0\n    dp = [[0] * n for _ in range(n)]\n    for L in range(2, n + 1):\n        for i in range(n - L + 1):\n            j = i + L - 1\n            dp[i][j] = min((dp[i][k] + dp[k + 1][j] + dims[i] * dims[k + 1] * dims[j + 1] for k in range(i, j)))\n    return dp[0][n + 1]\n",
+  "public": "assert matrix_chain([10,30,5,60]) == 4500\nassert matrix_chain([10,20]) == 0",
+  "hidden": "assert matrix_chain([10,30,5,60])==4500\nassert matrix_chain([10,20])==0\nassert matrix_chain([1,2,3])==6\nassert matrix_chain([40,20,30,10,30])==26000\nassert matrix_chain([5,10,3,12,5,50,6])==2010\nassert matrix_chain([2,2,2,2,2])==24",
+  "code_sha256": "496b8c86317beb80e5a2dc273ee2bfb9d006ed959e58d2ae7195dd8b2dc3622f"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 0,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [1]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "2f299b824a8a7d5185c14a335bc7a0318ee35475b86886660d35dcdae4148029"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 1,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[1] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "4c8837c0bf40268246e93d59df648799e9da81663dc67c8c5515fc24f0f0e0ae"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 2,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] <= len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "c16cd0f50b79a074001884d0af28bacb103bd05cb3d7e91aa4a65d7038399997"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 3,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[1]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "079872366cd8f52cb49936e4a3a95c99fb2ddc8ac8c6701add43a4c8d047c86e"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 5,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) or s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "414f0835de0202ebc643cdf9aeb45c71f86883730757357eded6d4f647686fac"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 6,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[1]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "150b316007394377bb388f6b7c7cb65ae97aad0e3cb3b7e86115e5cbac0c6d47"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 7,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[1] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "4ad188ec360d7f32cdf1c657b80cafaae5fbe403d526af2760bfc28dbc1617a6"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 8,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 2\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "c0b375c990b3ef725f7d3e25e99e36e77f1f1b9afdda3e48ec99e001927ef000"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 10,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v - term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "ad384c702bb445339e068113a63a748818665742444937c2881a3bb54e60793d"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 12,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[1] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "75e546d46e3264c16fc2657645221464c2049a33ad4b833301711f325274732c"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 13,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] <= len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "fa953e64dc548ec05650fa511641a6c9d2239df7d728d2bf5f2adc1353b3af61"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 14,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[1]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "2015f4828579337222770c4bea1cfae5c0aa4154ab6634b4f85899ef1b7e1ab1"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 16,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) or s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "81fea88d13aa6a167dce73c5da1d8f1b9aeb881d5fce212a3cedefb2dd991911"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 17,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[1]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "f699be3255afd230fbd134a59d1692921351dbeb15d3e83e8de41ed4d18ee6ae"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 18,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[1] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "ad19c6dd7a19a4c183009b88db97bea2ed75681aff783520ea3fe2b44e34007f"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 19,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 2\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "d7cb7367ebd0b7ad10fb4a9399688ebfe8fa2406ffb65acc6e5d15b201249089"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 21,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v // factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "6d79eeca5eb6ddb87693ba5934328ae1c6dc0309281bfe9fea8fdf4fd913420c"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 23,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[1]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "c3a6076405f85ff081d5e66c4a8a160e9f746d5a4ebdce5aa5f1554a6632b0c8"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 25,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[1] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "48e8845a85935b011ccd2f210cc9fd6db36d2b30ebd263a492a62e27f2a6e891"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 26,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 2\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "6f182a027360fb9f9c818a75bba7330dccfd559b8465715d05f64c06d9ebfa9d"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 27,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[1]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "222dc195a49641db327abdd4ecc0f1a6d4607af1dcc0e10ded8e62266673c68d"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 29,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[1] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "6647ed79f87c50b861349b8e5ec0f4072be396a2aea8aaf0c4e7913e078cfb6c"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 30,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 2\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "733faf50544a6a113f20e781a8f134a066630742239183ae15f5b2a7b684037a"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 31,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[1]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "f86ad9d3c466e35a1255799d21701facfbffd085172a5e073a91362c49496306"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 32,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[1] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "693272e2662f44d80a030d940eec13e7879ed774bb415c3ff7958b10755c4d46"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 33,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] <= len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "cf6ead361ad0131999417e49efff88b51b986ae5d02f6edc07d009bba2e1e06d"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 34,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[1]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "a11f21a9001860b09e2a705ffa2dd5a8715120fc25578fc0ec50f7fdf48fa316"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 35,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) or s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "4f1dfe403df03d4100399ef2bd229f14f94fa39d0a4a40b634359257e92db3c6"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 36,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[1] += 1\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "1f1778277d14cf2c55bb08f7c9235aede1e6a6475b754a09d68741bef3921828"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 37,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 2\n        return int(s[start:pos[0]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "aa9fd6b6a6ee0e4e8a93634df907d3ae9f17449dd48e63a9f39fa3531b4b8b42"
+ },
+ {
+  "family": "S07",
+  "title": "Integer expression parser with precedence",
+  "tier": "hard",
+  "mut_index": 38,
+  "buggy": "def evaluate(s):\n    s = s.replace(' ', '')\n    pos = [0]\n\n    def expr():\n        v = term()\n        while pos[0] < len(s) and s[pos[0]] in '+-':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v + term() if op == '+' else v - term()\n        return v\n\n    def term():\n        v = factor()\n        while pos[0] < len(s) and s[pos[0]] in '*/':\n            op = s[pos[0]]\n            pos[0] += 1\n            v = v * factor() if op == '*' else v / factor()\n        return v\n\n    def factor():\n        if s[pos[0]] == '(':\n            pos[0] += 1\n            v = expr()\n            assert s[pos[0]] == ')'\n            pos[0] += 1\n            return v\n        start = pos[0]\n        while pos[0] < len(s) and s[pos[0]].isdigit():\n            pos[0] += 1\n        return int(s[start:pos[1]])\n    return expr()\n",
+  "public": "assert evaluate(\"2+3*4\") == 14\nassert evaluate(\"(2+3)*4\") == 20",
+  "hidden": "assert evaluate(\"2+3*4\")==14\nassert evaluate(\"(2+3)*4\")==20\nassert evaluate(\"10-2-3\")==5\nassert evaluate(\"8/2/2\")==2\nassert evaluate(\"2*(3+4)*2\")==28\nassert evaluate(\"100/5/2\")==10\nassert evaluate(\"((2))\")==2\nassert evaluate(\"3+5*2-4/2\")==11",
+  "code_sha256": "de1370cead2ae41add47086695aaac5962459903e3610bed48e8cd46d0922fb0"
+ },
+ {
+  "family": "S08",
+  "title": "Token-bucket rate limiter over time",
+  "tier": "medium",
+  "mut_index": 0,
+  "buggy": "class TokenBucket:\n\n    def __init__(self, rate, capacity):\n        self.rate = rate\n        self.capacity = capacity\n        self.tokens = float(capacity)\n        self.last = 0.0\n\n    def allow(self, now, tokens=2):\n        if now < self.last:\n            now = self.last\n        self.tokens = min(self.capacity, self.tokens + (now - self.last) * self.rate)\n        self.last = now\n        if self.tokens >= tokens:\n            self.tokens -= tokens\n            return True\n        return False\n",
+  "public": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)",
+  "hidden": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)\nb=TokenBucket(1,1); assert b.allow(0) and not b.allow(0.2) and b.allow(1.0)\nb=TokenBucket(2,2); assert b.allow(0,2) and not b.allow(0,1) and b.allow(0.5,1)\nb=TokenBucket(10,1); assert b.allow(0) and b.allow(0.1)\nb=TokenBucket(1,3); assert b.allow(0,3) and not b.allow(0) and b.allow(1,1)",
+  "code_sha256": "42caec53a7029d4450da73acf66aa23d380c34286812f2744fce31a85798e90d"
+ },
+ {
+  "family": "S08",
+  "title": "Token-bucket rate limiter over time",
+  "tier": "medium",
+  "mut_index": 3,
+  "buggy": "class TokenBucket:\n\n    def __init__(self, rate, capacity):\n        self.rate = rate\n        self.capacity = capacity\n        self.tokens = float(capacity)\n        self.last = 0.0\n\n    def allow(self, now, tokens=1):\n        if now < self.last:\n            now = self.last\n        self.tokens = min(self.capacity, self.tokens + (now - self.last) // self.rate)\n        self.last = now\n        if self.tokens >= tokens:\n            self.tokens -= tokens\n            return True\n        return False\n",
+  "public": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)",
+  "hidden": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)\nb=TokenBucket(1,1); assert b.allow(0) and not b.allow(0.2) and b.allow(1.0)\nb=TokenBucket(2,2); assert b.allow(0,2) and not b.allow(0,1) and b.allow(0.5,1)\nb=TokenBucket(10,1); assert b.allow(0) and b.allow(0.1)\nb=TokenBucket(1,3); assert b.allow(0,3) and not b.allow(0) and b.allow(1,1)",
+  "code_sha256": "56e1a17f0dd230b26d1a18d36ddc9c9124dabaf56113d22588cb2b24816aa43e"
+ },
+ {
+  "family": "S08",
+  "title": "Token-bucket rate limiter over time",
+  "tier": "medium",
+  "mut_index": 4,
+  "buggy": "class TokenBucket:\n\n    def __init__(self, rate, capacity):\n        self.rate = rate\n        self.capacity = capacity\n        self.tokens = float(capacity)\n        self.last = 0.0\n\n    def allow(self, now, tokens=1):\n        if now < self.last:\n            now = self.last\n        self.tokens = min(self.capacity, self.tokens - (now - self.last) * self.rate)\n        self.last = now\n        if self.tokens >= tokens:\n            self.tokens -= tokens\n            return True\n        return False\n",
+  "public": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)",
+  "hidden": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)\nb=TokenBucket(1,1); assert b.allow(0) and not b.allow(0.2) and b.allow(1.0)\nb=TokenBucket(2,2); assert b.allow(0,2) and not b.allow(0,1) and b.allow(0.5,1)\nb=TokenBucket(10,1); assert b.allow(0) and b.allow(0.1)\nb=TokenBucket(1,3); assert b.allow(0,3) and not b.allow(0) and b.allow(1,1)",
+  "code_sha256": "3c07da1b500449e8d4d4e69804a0d7184d49359449a3684b636a808d80935deb"
+ },
+ {
+  "family": "S08",
+  "title": "Token-bucket rate limiter over time",
+  "tier": "medium",
+  "mut_index": 5,
+  "buggy": "class TokenBucket:\n\n    def __init__(self, rate, capacity):\n        self.rate = rate\n        self.capacity = capacity\n        self.tokens = float(capacity)\n        self.last = 0.0\n\n    def allow(self, now, tokens=1):\n        if now < self.last:\n            now = self.last\n        self.tokens = max(self.capacity, self.tokens + (now - self.last) * self.rate)\n        self.last = now\n        if self.tokens >= tokens:\n            self.tokens -= tokens\n            return True\n        return False\n",
+  "public": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)",
+  "hidden": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)\nb=TokenBucket(1,1); assert b.allow(0) and not b.allow(0.2) and b.allow(1.0)\nb=TokenBucket(2,2); assert b.allow(0,2) and not b.allow(0,1) and b.allow(0.5,1)\nb=TokenBucket(10,1); assert b.allow(0) and b.allow(0.1)\nb=TokenBucket(1,3); assert b.allow(0,3) and not b.allow(0) and b.allow(1,1)",
+  "code_sha256": "6dd69a5b5f01270ffad5ec1607aabdc91017387e54fe6812589236c6b4123338"
+ },
+ {
+  "family": "S08",
+  "title": "Token-bucket rate limiter over time",
+  "tier": "medium",
+  "mut_index": 6,
+  "buggy": "class TokenBucket:\n\n    def __init__(self, rate, capacity):\n        self.rate = rate\n        self.capacity = capacity\n        self.tokens = float(capacity)\n        self.last = 0.0\n\n    def allow(self, now, tokens=1):\n        if now < self.last:\n            now = self.last\n        self.tokens = min(self.capacity, self.tokens + (now - self.last) * self.rate)\n        self.last = now\n        if self.tokens > tokens:\n            self.tokens -= tokens\n            return True\n        return False\n",
+  "public": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)",
+  "hidden": "b=TokenBucket(2,2); assert b.allow(0.0) and b.allow(0.0) and not b.allow(0.0); assert b.allow(0.5)\nb=TokenBucket(1,1); assert b.allow(0) and not b.allow(0.2) and b.allow(1.0)\nb=TokenBucket(2,2); assert b.allow(0,2) and not b.allow(0,1) and b.allow(0.5,1)\nb=TokenBucket(10,1); assert b.allow(0) and b.allow(0.1)\nb=TokenBucket(1,3); assert b.allow(0,3) and not b.allow(0) and b.allow(1,1)",
+  "code_sha256": "885c925beaa0b58975844b4994366345c91729e17bb633dd557b7c59d3968244"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 2,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[1] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "ef5fa323d9a4f7ad27c36677fb213b680b5b8009bf9fee6095e68a21b51ca584"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 4,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] + o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "9608691033a6afa3f86ac09bc52a3695ca9b2c6c0b17370fb54b2000ae7f4e1b"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 5,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[2] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "e3cb92cd06530be3ca693e81282826d83016a2b6e6207511f4d03f29fda48a0c"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 6,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[2]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "f621eb0eb056e33f10076ba9d54222884a099b9f338bfb617ddfc5d3c9b2cb25"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 7,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] + o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "53b6624f326bed749c985ba88743de2a57ed56b86c4560bbad2955c2e58c09f6"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 8,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) // (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "946735f503738b3f1d3d37cad693a28072e6e3f94811dff9c285c3e392995ebc"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 9,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[2] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "0f58c0563a34b158fa464af117ee818ffa7213c0616a7cf8a576e85300848c0d"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 10,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[2]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "30256a9cf6847025b8ff0105db306531368e99ea1ddc61fb5e56d60d5f65da2a"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 14,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] + o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "70a3d9adb734c644c2eb0fd61404d54624b1dd675948967df178387783cc3146"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 19,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-3], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "2014760fe82618a4ec8ff96052e957b9c6d693d00a816c801ace998fd1279f93"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 20,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-2], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "0d55fa3477b9aae48c6bb147a37cb5851f7d21ffee932e283d20930b22cc8259"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 21,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 1:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "a4c5e65739c1a6b114ec5088ecc7d7714ba47b84348f4b1e49873f11df413bf9"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 23,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 or cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "f6c17b093a66fc585dfc96f6bff4341df6fbd4077ec264cc7bc223f040889bc8"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 26,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-3], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "21b00e0f093b65324c2cb385fc0bb753171a2abb3111161894b32585ea25bfd6"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 27,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-2], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "22d05cec745a5840ced38ddac86bae3def8abf5abc97a763537bd8ab8556349a"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 28,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 1:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "f4294736cb0f24384d21ee832629fa7695a6688b7c7a7a73e7932aa450884b5c"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 30,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 or cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "aa05ecab6b70868337c03b2f0531e363d512a62b1b9debd7878b133f4b694650"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 31,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-2] + upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "73a3bd88a71da67320bdb75349c369177b53da89bb6ad4115dbbcb6d1f908ed3"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 32,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] + upper[:-2]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "2ed4ab8a1d2c54865a70641bfb3ce23719888944e1af60a8225cc6ecf14f39e9"
+ },
+ {
+  "family": "S09",
+  "title": "Convex hull (collinear points excluded)",
+  "tier": "hard",
+  "mut_index": 33,
+  "buggy": "def convex_hull(points):\n    pts = sorted(set(points))\n    if len(pts) <= 1:\n        return pts\n\n    def cross(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n    lower = []\n    for p in pts:\n        while len(lower) >= 2 and cross(lower[-2], lower[-1], p) <= 0:\n            lower.pop()\n        lower.append(p)\n    upper = []\n    for p in reversed(pts):\n        while len(upper) >= 2 and cross(upper[-2], upper[-1], p) <= 0:\n            upper.pop()\n        upper.append(p)\n    return lower[:-1] - upper[:-1]\n",
+  "public": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)])) == {(0,0),(1,0),(1,1),(0,1)}",
+  "hidden": "assert set(convex_hull([(0,0),(1,0),(1,1),(0,1),(0.5,0.5)]))=={(0,0),(1,0),(1,1),(0,1)}\nassert convex_hull([(0,0),(1,0),(2,0)])==[(0,0),(2,0)]\nassert convex_hull([])==[]\nassert convex_hull([(1,1)])==[(1,1)]\nassert convex_hull([(0,0),(0,0),(1,0),(1,0),(0,1)]) in ([(0,0),(1,0),(0,1)],[(0,1),(1,0),(0,0)])\nassert len(convex_hull([(0,0),(1,0),(2,0),(2,1),(1,1),(0,1)]))==4",
+  "code_sha256": "b1a8b67b21fb6aea7ab02b764cf5e636dfa25004ee55b836b61f1154557efe5e"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 0,
+  "buggy": "def median(a, b):\n    m = sorted(a - b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 2 - 1] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "ed063ab36b5b5334ee9984cac9354c6ec6bc8e2bb48813b5d390976812b14255"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 1,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 3:\n        return float(m[n // 2])\n    return (m[n // 2 - 1] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "bdeb73c71f9c797a1f6a2a0056df23b5a7e685e4943af2ee0fa4f718d111b170"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 4,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n * 2])\n    return (m[n // 2 - 1] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "670d1399c5249bb22c2a96a5b5969745cd5afdd45fa859cf631b192ffbcc8ff7"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 5,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 3 - 1] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "a934c8c4458a5e5c3f2dcd7fefacbf725c2e6569fd88e2a708685d3c85539744"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 6,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n * 2 - 1] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "2aa6705f04d195a59775e591e9c6a6c004603818addc7771ddada15a818d03d6"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 7,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 2 - 2] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "f475595f06384670aaa4b132dbe528e2cd0a670f2ebd0cb7b492b6c67b99f3a8"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 8,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 2 + 1] + m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "925a3c3684fb41fc14a4b1bea80366de79d12fc0faaab62b87280772a371e378"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 9,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 2 - 1] + m[n // 3]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "8bebbeebf1f82255906136c0456a8c497c4c61149d3152d7c11dd5f5a8b3b794"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 10,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 2 - 1] + m[n * 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "b7d4893f89a30c2c5093a2c3a337537a583712f997c6c7c1db049f22c808d494"
+ },
+ {
+  "family": "S10",
+  "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+  "tier": "hard",
+  "mut_index": 11,
+  "buggy": "def median(a, b):\n    m = sorted(a + b)\n    n = len(m)\n    if n % 2:\n        return float(m[n // 2])\n    return (m[n // 2 - 1] - m[n // 2]) / 2.0\n",
+  "public": "assert median([1,3],[2]) == 2.0\nassert median([1,2],[3,4]) == 2.5",
+  "hidden": "assert median([1,3],[2])==2.0\nassert median([1,2],[3,4])==2.5\nassert median([],[1])==1.0\nassert median([2],[])==2.0\nassert median([-5,-3],[-4,-2])==-3.5\nassert median([1,1],[1,1])==1.0\nassert median([1,2,3],[4,5,6])==3.5\nassert median([1,5],[2,3,4])==3.0",
+  "code_sha256": "fc965ef8250b3654d110083afbbdd3946820d16f25a2cc84931ae4fa443d263c"
+ }
+]
